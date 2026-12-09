@@ -3,10 +3,10 @@
   "câmera wifi": {
    "cat": "eletronicos",
    "origem": "fixa",
-   "usos": 55,
-   "achados": 18,
+   "usos": 56,
+   "achados": 19,
    "criado": "2026-10-09",
-   "ultimo_uso": "2026-12-06"
+   "ultimo_uso": "2026-12-08"
   },
   "utilidades domésticas criativas": {
    "cat": "lar",
@@ -27,7 +27,7 @@
   "tomada inteligente": {
    "cat": "eletronicos",
    "origem": "fixa",
-   "usos": 32,
+   "usos": 33,
    "achados": 5,
    "criado": "2026-10-09",
    "ultimo_uso": "2026-12-08"
@@ -91,7 +91,7 @@
   "lâmpada inteligente": {
    "cat": "eletronicos",
    "origem": "fixa",
-   "usos": 49,
+   "usos": 50,
    "achados": 32,
    "criado": "2026-10-09",
    "ultimo_uso": "2026-12-08"
@@ -123,7 +123,7 @@
   "cortador multifuncional": {
    "cat": "lar",
    "origem": "fixa",
-   "usos": 44,
+   "usos": 45,
    "achados": 16,
    "criado": "2026-10-09",
    "ultimo_uso": "2026-12-08"
@@ -139,10 +139,10 @@
   "mini impressora térmica": {
    "cat": "eletronicos",
    "origem": "fixa",
-   "usos": 42,
-   "achados": 79,
+   "usos": 43,
+   "achados": 80,
    "criado": "2026-10-10",
-   "ultimo_uso": "2026-12-05"
+   "ultimo_uso": "2026-12-08"
   },
   "potes herméticos": {
    "cat": "lar",
@@ -155,10 +155,10 @@
   "air fryer acessórios": {
    "cat": "lar",
    "origem": "fixa",
-   "usos": 30,
+   "usos": 31,
    "achados": 0,
    "criado": "2026-10-10",
-   "ultimo_uso": "2026-12-06"
+   "ultimo_uso": "2026-12-08"
   },
   "power bank": {
    "cat": "eletronicos",
@@ -187,7 +187,7 @@
   "organizador acrílico": {
    "cat": "casa_e_decoracao",
    "origem": "fixa",
-   "usos": 40,
+   "usos": 41,
    "achados": 96,
    "criado": "2026-10-31",
    "ultimo_uso": "2026-12-08"
@@ -203,10 +203,10 @@
   "copo térmico": {
    "cat": "casa_e_decoracao",
    "origem": "fixa",
-   "usos": 24,
+   "usos": 25,
    "achados": 7,
    "criado": "2026-10-31",
-   "ultimo_uso": "2026-12-06"
+   "ultimo_uso": "2026-12-08"
   },
   "sensor temperatura toque": {
    "cat": "eletronicos_e_gadgets",
@@ -227,8 +227,8 @@
   "organizador closet": {
    "cat": "casa_e_decoracao",
    "origem": "fixa",
-   "usos": 31,
-   "achados": 49,
+   "usos": 32,
+   "achados": 50,
    "criado": "2026-11-01",
    "ultimo_uso": "2026-12-08"
   },
@@ -239,22 +239,6 @@
    "achados": 70,
    "criado": "2026-11-02",
    "ultimo_uso": "2026-12-08"
-  },
-  "tapete 3d efeito oceano": {
-   "cat": "casa_e_decoracao",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-03",
-   "ultimo_uso": "2026-11-03"
-  },
-  "luminária projeção constelação": {
-   "cat": "eletronicos_e_gadgets",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-03",
-   "ultimo_uso": "2026-11-03"
   },
   "espelho decorativo": {
    "cat": "casa_e_decoracao",
@@ -271,38 +255,6 @@
    "achados": 2,
    "criado": "2026-11-03",
    "ultimo_uso": "2026-12-08"
-  },
-  "capa silicone tampa panela": {
-   "cat": "utilidades_praticas",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-04",
-   "ultimo_uso": "2026-11-04"
-  },
-  "porta vela magnético": {
-   "cat": "casa_e_decoracao",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-04",
-   "ultimo_uso": "2026-11-04"
-  },
-  "relógio projeção holográfica": {
-   "cat": "eletronicos_e_gadgets",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-04",
-   "ultimo_uso": "2026-11-04"
-  },
-  "organizador cabos adesivo": {
-   "cat": "utilidades_praticas",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-04",
-   "ultimo_uso": "2026-11-04"
   },
   "sensor movimento luz noturna": {
    "cat": "eletronicos_e_gadgets",
@@ -547,10 +499,10 @@
   "luminária decorativa": {
    "cat": "casa_e_decoracao",
    "origem": "fixa",
-   "usos": 33,
-   "achados": 142,
+   "usos": 34,
+   "achados": 145,
    "criado": "2026-11-08",
-   "ultimo_uso": "2026-12-06"
+   "ultimo_uso": "2026-12-08"
   },
   "abridor garrafa automático": {
    "cat": "utilidades_praticas",
@@ -987,10 +939,10 @@
   "descascador automático frutas": {
    "cat": "utilidades_praticas",
    "origem": "ia",
-   "usos": 9,
+   "usos": 10,
    "achados": 5,
    "criado": "2026-11-13",
-   "ultimo_uso": "2026-12-06"
+   "ultimo_uso": "2026-12-08"
   },
   "carregador wireless portátil": {
    "cat": "eletronicos_e_gadgets",
@@ -1051,10 +1003,10 @@
   "luminária usb recarregável": {
    "cat": "eletronicos_e_gadgets",
    "origem": "ia",
-   "usos": 18,
-   "achados": 59,
+   "usos": 19,
+   "achados": 67,
    "criado": "2026-11-14",
-   "ultimo_uso": "2026-12-07"
+   "ultimo_uso": "2026-12-08"
   },
   "espremedor frutas manual": {
    "cat": "utilidades_praticas",
@@ -1947,10 +1899,10 @@
   "mini projetor estrelado": {
    "cat": "eletronicos_e_gadgets",
    "origem": "ia",
-   "usos": 4,
+   "usos": 5,
    "achados": 2,
    "criado": "2026-11-19",
-   "ultimo_uso": "2026-12-03"
+   "ultimo_uso": "2026-12-08"
   },
   "cortador gelo em cubos": {
    "cat": "utilidades_praticas",
@@ -4131,10 +4083,10 @@
   "organizador bolsa porta": {
    "cat": "utilidades_praticas",
    "origem": "ia",
-   "usos": 2,
-   "achados": 8,
+   "usos": 3,
+   "achados": 11,
    "criado": "2026-12-04",
-   "ultimo_uso": "2026-12-05"
+   "ultimo_uso": "2026-12-08"
   },
   "suporte celular magnético": {
    "cat": "eletronicos_e_gadgets",
@@ -4799,6 +4751,54 @@
    "achados": 0,
    "criado": "2026-12-08",
    "ultimo_uso": "2026-12-08"
+  },
+  "câmera porta-malas wifi": {
+   "cat": "eletronicos_e_gadgets",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-08",
+   "ultimo_uso": "2026-12-08"
+  },
+  "espelho efeito água": {
+   "cat": "casa_e_decoracao",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-08",
+   "ultimo_uso": "2026-12-08"
+  },
+  "porta escova facial": {
+   "cat": "utilidades_praticas",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-08",
+   "ultimo_uso": "2026-12-08"
+  },
+  "carregador magnético carro": {
+   "cat": "eletronicos_e_gadgets",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-08",
+   "ultimo_uso": "2026-12-08"
+  },
+  "prateleira geométrica acrílico": {
+   "cat": "casa_e_decoracao",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-08",
+   "ultimo_uso": "2026-12-08"
+  },
+  "organizador tampa rosca": {
+   "cat": "utilidades_praticas",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-08",
+   "ultimo_uso": "2026-12-08"
   }
  },
  "categorias": {
@@ -4815,9 +4815,9 @@
     "moda": 19,
     "cabelo": 1,
     "casa_fofa": 7,
-    "utilidades_praticas": 574,
-    "eletronicos_e_gadgets": 2204,
-    "casa_e_decoracao": 612
+    "utilidades_praticas": 578,
+    "eletronicos_e_gadgets": 2229,
+    "casa_e_decoracao": 617
    }
   },
   "100725": {
@@ -4831,8 +4831,8 @@
     "pet": 813,
     "casa_fofa": 7,
     "utilidades_praticas": 429,
-    "eletronicos_e_gadgets": 2063,
-    "casa_e_decoracao": 497
+    "eletronicos_e_gadgets": 2087,
+    "casa_e_decoracao": 500
    }
   },
   "101273": {
@@ -4846,8 +4846,8 @@
     "pet": 673,
     "casa_fofa": 7,
     "utilidades_praticas": 211,
-    "eletronicos_e_gadgets": 1545,
-    "casa_e_decoracao": 115
+    "eletronicos_e_gadgets": 1564,
+    "casa_e_decoracao": 118
    },
    "usos": 1,
    "ultimo_uso": "2026-10-15",
@@ -4867,9 +4867,9 @@
     "autocuidado": 24,
     "moda": 376,
     "cabelo": 6,
-    "utilidades_praticas": 141054,
-    "eletronicos_e_gadgets": 54518,
-    "casa_e_decoracao": 227114
+    "utilidades_praticas": 142622,
+    "eletronicos_e_gadgets": 55757,
+    "casa_e_decoracao": 229038
    }
   },
   "100715": {
@@ -4881,9 +4881,9 @@
     "lar": 1938,
     "pet": 128,
     "brinquedos": 417,
-    "utilidades_praticas": 3721,
-    "eletronicos_e_gadgets": 2182,
-    "casa_e_decoracao": 440
+    "utilidades_praticas": 3743,
+    "eletronicos_e_gadgets": 2191,
+    "casa_e_decoracao": 443
    }
   },
   "101191": {
@@ -4895,9 +4895,9 @@
     "lar": 1367,
     "brinquedos": 334,
     "pet": 55,
-    "utilidades_praticas": 2203,
-    "eletronicos_e_gadgets": 1519,
-    "casa_e_decoracao": 206
+    "utilidades_praticas": 2222,
+    "eletronicos_e_gadgets": 1524,
+    "casa_e_decoracao": 207
    },
    "usos": 1,
    "ultimo_uso": "2026-10-09",
@@ -4914,8 +4914,8 @@
     "brinquedos": 115,
     "casa_fofa": 8,
     "cabelo": 2,
-    "utilidades_praticas": 5189,
-    "eletronicos_e_gadgets": 2203,
+    "utilidades_praticas": 5465,
+    "eletronicos_e_gadgets": 2214,
     "casa_e_decoracao": 186
    }
   },
@@ -4949,9 +4949,9 @@
     "eletronicos": 208,
     "cabelo": 5,
     "moda": 3,
-    "utilidades_praticas": 1840,
-    "eletronicos_e_gadgets": 625,
-    "casa_e_decoracao": 3931
+    "utilidades_praticas": 1845,
+    "eletronicos_e_gadgets": 634,
+    "casa_e_decoracao": 3932
    }
   },
   "100668": {
@@ -4965,9 +4965,9 @@
     "lar": 524,
     "cabelo": 2,
     "moda": 3,
-    "utilidades_praticas": 1376,
-    "eletronicos_e_gadgets": 602,
-    "casa_e_decoracao": 163
+    "utilidades_praticas": 1379,
+    "eletronicos_e_gadgets": 610,
+    "casa_e_decoracao": 164
    }
   },
   "100920": {
@@ -4996,9 +4996,9 @@
     "automotivo": 2216,
     "casa_fofa": 28,
     "moda": 2,
-    "eletronicos_e_gadgets": 969,
-    "utilidades_praticas": 2289,
-    "casa_e_decoracao": 1528
+    "eletronicos_e_gadgets": 983,
+    "utilidades_praticas": 2335,
+    "casa_e_decoracao": 1536
    }
   },
   "100684": {
@@ -5012,8 +5012,8 @@
     "automotivo": 97,
     "casa_fofa": 6,
     "moda": 2,
-    "utilidades_praticas": 474,
-    "eletronicos_e_gadgets": 348,
+    "utilidades_praticas": 499,
+    "eletronicos_e_gadgets": 352,
     "casa_e_decoracao": 307
    }
   },
@@ -5043,8 +5043,8 @@
     "beleza": 4,
     "cabelo": 1,
     "moda": 1,
-    "casa_e_decoracao": 2997,
-    "utilidades_praticas": 6194,
+    "casa_e_decoracao": 3037,
+    "utilidades_praticas": 6501,
     "eletronicos_e_gadgets": 141
    }
   },
@@ -5058,9 +5058,9 @@
     "eletronicos": 6092,
     "automotivo": 11,
     "cabelo": 1,
-    "casa_e_decoracao": 944,
+    "casa_e_decoracao": 948,
     "eletronicos_e_gadgets": 94,
-    "utilidades_praticas": 4547
+    "utilidades_praticas": 4809
    }
   },
   "101378": {
@@ -5088,9 +5088,9 @@
     "beleza": 1,
     "cabelo": 1,
     "casa_fofa": 2,
-    "eletronicos_e_gadgets": 700,
-    "casa_e_decoracao": 636,
-    "utilidades_praticas": 175
+    "eletronicos_e_gadgets": 701,
+    "casa_e_decoracao": 638,
+    "utilidades_praticas": 179
    }
   },
   "100739": {
@@ -5104,7 +5104,7 @@
     "lar": 2,
     "casa_e_decoracao": 52,
     "eletronicos_e_gadgets": 37,
-    "utilidades_praticas": 1
+    "utilidades_praticas": 3
    }
   },
   "101409": {
@@ -5127,8 +5127,8 @@
     "lar": 24,
     "pet": 188,
     "casa_fofa": 2,
-    "eletronicos_e_gadgets": 151,
-    "utilidades_praticas": 30,
+    "eletronicos_e_gadgets": 153,
+    "utilidades_praticas": 31,
     "casa_e_decoracao": 127
    },
    "achados": 19,
@@ -5163,9 +5163,9 @@
     "cabelo": 1,
     "casa_fofa": 2,
     "moda": 1,
-    "eletronicos_e_gadgets": 24005,
-    "casa_e_decoracao": 589,
-    "utilidades_praticas": 2181
+    "eletronicos_e_gadgets": 24676,
+    "casa_e_decoracao": 592,
+    "utilidades_praticas": 2261
    }
   },
   "100703": {
@@ -5180,9 +5180,9 @@
     "cabelo": 1,
     "casa_fofa": 2,
     "moda": 1,
-    "eletronicos_e_gadgets": 3303,
-    "casa_e_decoracao": 581,
-    "utilidades_praticas": 1736
+    "eletronicos_e_gadgets": 3311,
+    "casa_e_decoracao": 584,
+    "utilidades_praticas": 1805
    }
   },
   "101111": {
@@ -5196,9 +5196,9 @@
     "masculino": 39,
     "cabelo": 1,
     "casa_fofa": 1,
-    "casa_e_decoracao": 548,
-    "utilidades_praticas": 838,
-    "eletronicos_e_gadgets": 795
+    "casa_e_decoracao": 550,
+    "utilidades_praticas": 843,
+    "eletronicos_e_gadgets": 800
    }
   },
   "100630": {
@@ -5213,9 +5213,9 @@
     "beleza": 2690,
     "cabelo": 2979,
     "autocuidado": 4,
-    "casa_e_decoracao": 6175,
-    "utilidades_praticas": 9957,
-    "eletronicos_e_gadgets": 708
+    "casa_e_decoracao": 6377,
+    "utilidades_praticas": 10257,
+    "eletronicos_e_gadgets": 724
    }
   },
   "100663": {
@@ -5230,9 +5230,9 @@
     "beleza": 1589,
     "cabelo": 2942,
     "autocuidado": 4,
-    "casa_e_decoracao": 5874,
-    "utilidades_praticas": 5489,
-    "eletronicos_e_gadgets": 495
+    "casa_e_decoracao": 6014,
+    "utilidades_praticas": 5747,
+    "eletronicos_e_gadgets": 509
    }
   },
   "100886": {
@@ -5244,7 +5244,7 @@
     "pet": 10,
     "brinquedos": 5,
     "beleza": 1272,
-    "utilidades_praticas": 2890,
+    "utilidades_praticas": 2921,
     "eletronicos_e_gadgets": 70,
     "casa_e_decoracao": 1
    },
@@ -5261,7 +5261,7 @@
     "automotivo": 9,
     "beleza": 4,
     "utilidades_praticas": 86,
-    "casa_e_decoracao": 43,
+    "casa_e_decoracao": 91,
     "eletronicos_e_gadgets": 72
    }
   },
@@ -5272,7 +5272,8 @@
     "brinquedos": 1,
     "lar": 2,
     "pet": 1,
-    "beleza": 1
+    "beleza": 1,
+    "casa_e_decoracao": 1
    }
   },
   "100660": {
@@ -5283,8 +5284,8 @@
     "pet": 57,
     "eletronicos": 47,
     "cabelo": 7,
-    "utilidades_praticas": 2688,
-    "casa_e_decoracao": 58,
+    "utilidades_praticas": 2719,
+    "casa_e_decoracao": 60,
     "eletronicos_e_gadgets": 4
    }
   },
@@ -5296,8 +5297,8 @@
     "pet": 57,
     "eletronicos": 44,
     "cabelo": 7,
-    "utilidades_praticas": 2672,
-    "casa_e_decoracao": 58,
+    "utilidades_praticas": 2701,
+    "casa_e_decoracao": 60,
     "eletronicos_e_gadgets": 4
    },
    "achados": 1,
@@ -5329,7 +5330,8 @@
     "pet": 14,
     "lar": 191,
     "cabelo": 29,
-    "utilidades_praticas": 402
+    "utilidades_praticas": 402,
+    "casa_e_decoracao": 4
    }
   },
   "100869": {
@@ -5371,7 +5373,8 @@
     "lar": 66,
     "eletronicos": 10,
     "cabelo": 6,
-    "utilidades_praticas": 263
+    "utilidades_praticas": 263,
+    "casa_e_decoracao": 2
    }
   },
   "100889": {
@@ -5401,16 +5404,17 @@
     "pet": 11,
     "beleza": 313,
     "cabelo": 1,
-    "casa_e_decoracao": 5820,
-    "utilidades_praticas": 1761,
-    "eletronicos_e_gadgets": 367
+    "casa_e_decoracao": 5960,
+    "utilidades_praticas": 1973,
+    "eletronicos_e_gadgets": 381
    },
-   "achados": 20
+   "achados": 22
   },
   "100870": {
    "nivel": 2,
    "votos": {
-    "masculino": 35
+    "masculino": 35,
+    "casa_e_decoracao": 2
    }
   },
   "100001": {
@@ -5424,9 +5428,9 @@
     "automotivo": 74,
     "beleza": 4,
     "autocuidado": 510,
-    "casa_e_decoracao": 928,
-    "utilidades_praticas": 20135,
-    "eletronicos_e_gadgets": 623
+    "casa_e_decoracao": 930,
+    "utilidades_praticas": 20191,
+    "eletronicos_e_gadgets": 625
    }
   },
   "100002": {
@@ -5453,9 +5457,9 @@
     "automotivo": 12,
     "brinquedos": 11,
     "eletronicos": 46,
-    "utilidades_praticas": 900,
-    "eletronicos_e_gadgets": 113,
-    "casa_e_decoracao": 989
+    "utilidades_praticas": 919,
+    "eletronicos_e_gadgets": 114,
+    "casa_e_decoracao": 991
    }
   },
   "101176": {
@@ -5475,15 +5479,16 @@
     "pet": 6,
     "eletronicos": 8,
     "automotivo": 1,
-    "utilidades_praticas": 823,
-    "casa_e_decoracao": 312,
+    "utilidades_praticas": 826,
+    "casa_e_decoracao": 317,
     "eletronicos_e_gadgets": 63
    }
   },
   "100958": {
    "nivel": 2,
    "votos": {
-    "masculino": 10
+    "masculino": 10,
+    "utilidades_praticas": 1
    }
   },
   "100711": {
@@ -5496,9 +5501,9 @@
     "automotivo": 492,
     "pet": 1659,
     "casa_fofa": 113,
-    "eletronicos_e_gadgets": 1518,
-    "utilidades_praticas": 772,
-    "casa_e_decoracao": 48333
+    "eletronicos_e_gadgets": 1537,
+    "utilidades_praticas": 778,
+    "casa_e_decoracao": 48360
    }
   },
   "101156": {
@@ -5511,7 +5516,7 @@
     "automotivo": 62,
     "pet": 1012,
     "casa_fofa": 59,
-    "casa_e_decoracao": 1217,
+    "casa_e_decoracao": 1219,
     "eletronicos_e_gadgets": 90
    },
    "achados": 1
@@ -5525,9 +5530,9 @@
     "pet": 51,
     "brinquedos": 16,
     "beleza": 999,
-    "casa_e_decoracao": 133,
-    "utilidades_praticas": 1179,
-    "eletronicos_e_gadgets": 48
+    "casa_e_decoracao": 140,
+    "utilidades_praticas": 1189,
+    "eletronicos_e_gadgets": 50
    }
   },
   "100867": {
@@ -5539,9 +5544,9 @@
     "pet": 51,
     "brinquedos": 16,
     "beleza": 997,
-    "casa_e_decoracao": 103,
-    "utilidades_praticas": 1175,
-    "eletronicos_e_gadgets": 48
+    "casa_e_decoracao": 110,
+    "utilidades_praticas": 1185,
+    "eletronicos_e_gadgets": 50
    },
    "achados": 10
   },
@@ -5553,8 +5558,8 @@
     "lar": 44,
     "eletronicos": 14,
     "automotivo": 6,
-    "utilidades_praticas": 71,
-    "eletronicos_e_gadgets": 21,
+    "utilidades_praticas": 73,
+    "eletronicos_e_gadgets": 22,
     "casa_e_decoracao": 4
    }
   },
@@ -5568,7 +5573,7 @@
     "beleza": 3,
     "cabelo": 1,
     "casa_e_decoracao": 15,
-    "utilidades_praticas": 17
+    "utilidades_praticas": 18
    }
   },
   "102010": {
@@ -5579,7 +5584,7 @@
     "eletronicos": 14,
     "lar": 13,
     "casa_e_decoracao": 15,
-    "utilidades_praticas": 1
+    "utilidades_praticas": 2
    }
   },
   "100009": {
@@ -5596,7 +5601,7 @@
     "cabelo": 40,
     "autocuidado": 1,
     "casa_e_decoracao": 454,
-    "utilidades_praticas": 514,
+    "utilidades_praticas": 527,
     "eletronicos_e_gadgets": 191
    }
   },
@@ -5691,9 +5696,9 @@
     "moda": 18,
     "casa_fofa": 13,
     "cabelo": 1,
-    "eletronicos_e_gadgets": 71098,
-    "utilidades_praticas": 4511,
-    "casa_e_decoracao": 506
+    "eletronicos_e_gadgets": 71333,
+    "utilidades_praticas": 4516,
+    "casa_e_decoracao": 512
    }
   },
   "100075": {
@@ -5708,9 +5713,9 @@
     "moda": 18,
     "casa_fofa": 13,
     "cabelo": 1,
-    "eletronicos_e_gadgets": 59706,
-    "utilidades_praticas": 4510,
-    "casa_e_decoracao": 503
+    "eletronicos_e_gadgets": 59915,
+    "utilidades_praticas": 4515,
+    "casa_e_decoracao": 509
    }
   },
   "100284": {
@@ -5720,8 +5725,8 @@
     "masculino": 472,
     "automotivo": 2698,
     "lar": 2130,
-    "eletronicos_e_gadgets": 12287,
-    "utilidades_praticas": 3591,
+    "eletronicos_e_gadgets": 12418,
+    "utilidades_praticas": 3594,
     "casa_e_decoracao": 14
    },
    "achados": 1
@@ -5738,9 +5743,9 @@
     "cabelo": 4,
     "casa_fofa": 22,
     "moda": 4,
-    "utilidades_praticas": 6140,
-    "eletronicos_e_gadgets": 9354,
-    "casa_e_decoracao": 2143
+    "utilidades_praticas": 6170,
+    "eletronicos_e_gadgets": 9746,
+    "casa_e_decoracao": 2147
    }
   },
   "102249": {
@@ -5752,9 +5757,9 @@
     "brinquedos": 45,
     "masculino": 261,
     "pet": 140,
-    "utilidades_praticas": 2307,
-    "casa_e_decoracao": 1762,
-    "eletronicos_e_gadgets": 3662
+    "utilidades_praticas": 2331,
+    "casa_e_decoracao": 1766,
+    "eletronicos_e_gadgets": 4010
    }
   },
   "102593": {
@@ -5764,7 +5769,7 @@
     "automotivo": 4372,
     "lar": 36,
     "masculino": 2,
-    "eletronicos_e_gadgets": 1071,
+    "eletronicos_e_gadgets": 1240,
     "utilidades_praticas": 6
    }
   },
@@ -5788,7 +5793,7 @@
     "lar": 18,
     "pet": 1,
     "brinquedos": 6,
-    "eletronicos_e_gadgets": 1401,
+    "eletronicos_e_gadgets": 1407,
     "utilidades_praticas": 293,
     "casa_e_decoracao": 2
    }
@@ -5799,7 +5804,7 @@
     "eletronicos": 333,
     "automotivo": 2454,
     "lar": 5,
-    "eletronicos_e_gadgets": 386,
+    "eletronicos_e_gadgets": 389,
     "utilidades_praticas": 46
    },
    "usos": 1,
@@ -5840,7 +5845,7 @@
     "brinquedos": 19,
     "lar": 25,
     "masculino": 33,
-    "eletronicos_e_gadgets": 1754,
+    "eletronicos_e_gadgets": 1920,
     "utilidades_praticas": 83,
     "casa_e_decoracao": 357
    }
@@ -5857,9 +5862,9 @@
     "autocuidado": 34,
     "casa_fofa": 293,
     "cabelo": 2,
-    "eletronicos_e_gadgets": 33835,
-    "utilidades_praticas": 29628,
-    "casa_e_decoracao": 439
+    "eletronicos_e_gadgets": 34726,
+    "utilidades_praticas": 29967,
+    "casa_e_decoracao": 443
    }
   },
   "100042": {
@@ -5871,8 +5876,8 @@
     "masculino": 8,
     "pet": 3,
     "brinquedos": 12,
-    "eletronicos_e_gadgets": 15036,
-    "utilidades_praticas": 103,
+    "eletronicos_e_gadgets": 15780,
+    "utilidades_praticas": 104,
     "casa_e_decoracao": 15
    }
   },
@@ -5882,8 +5887,8 @@
     "eletronicos": 2130,
     "lar": 18,
     "automotivo": 5,
-    "eletronicos_e_gadgets": 9682,
-    "utilidades_praticas": 70
+    "eletronicos_e_gadgets": 10257,
+    "utilidades_praticas": 71
    },
    "usos": 1,
    "ultimo_uso": "2026-10-17",
@@ -5898,8 +5903,8 @@
     "brinquedos": 33,
     "masculino": 5,
     "casa_fofa": 7,
-    "eletronicos_e_gadgets": 907,
-    "utilidades_praticas": 258,
+    "eletronicos_e_gadgets": 934,
+    "utilidades_praticas": 259,
     "casa_e_decoracao": 114
    }
   },
@@ -5927,7 +5932,7 @@
     "pet": 107,
     "masculino": 7,
     "utilidades_praticas": 365,
-    "eletronicos_e_gadgets": 547,
+    "eletronicos_e_gadgets": 555,
     "casa_e_decoracao": 42
    },
    "usos": 1,
@@ -5944,9 +5949,9 @@
     "pet": 65,
     "moda": 12,
     "casa_fofa": 1445,
-    "eletronicos_e_gadgets": 42550,
+    "eletronicos_e_gadgets": 43706,
     "utilidades_praticas": 13584,
-    "casa_e_decoracao": 48570
+    "casa_e_decoracao": 48870
    }
   },
   "100037": {
@@ -5959,8 +5964,8 @@
     "masculino": 8,
     "pet": 69,
     "casa_fofa": 289,
-    "eletronicos_e_gadgets": 14811,
-    "utilidades_praticas": 25,
+    "eletronicos_e_gadgets": 14943,
+    "utilidades_praticas": 26,
     "casa_e_decoracao": 61
    }
   },
@@ -5972,7 +5977,7 @@
     "automotivo": 482,
     "brinquedos": 1552,
     "casa_fofa": 263,
-    "eletronicos_e_gadgets": 14195,
+    "eletronicos_e_gadgets": 14306,
     "utilidades_praticas": 19,
     "casa_e_decoracao": 25
    },
@@ -5989,9 +5994,9 @@
     "eletronicos": 1595,
     "masculino": 22,
     "casa_fofa": 7,
-    "eletronicos_e_gadgets": 1428,
-    "utilidades_praticas": 63,
-    "casa_e_decoracao": 168
+    "eletronicos_e_gadgets": 1477,
+    "utilidades_praticas": 64,
+    "casa_e_decoracao": 172
    },
    "achados": 9
   },
@@ -6006,9 +6011,9 @@
     "automotivo": 68,
     "casa_fofa": 7,
     "beleza": 2,
-    "eletronicos_e_gadgets": 633,
-    "casa_e_decoracao": 139,
-    "utilidades_praticas": 199
+    "eletronicos_e_gadgets": 650,
+    "casa_e_decoracao": 140,
+    "utilidades_praticas": 202
    }
   },
   "100046": {
@@ -6020,7 +6025,7 @@
     "pet": 1,
     "masculino": 2,
     "autocuidado": 6,
-    "eletronicos_e_gadgets": 88,
+    "eletronicos_e_gadgets": 89,
     "utilidades_praticas": 39,
     "casa_e_decoracao": 9
    }
@@ -6031,7 +6036,7 @@
     "lar": 18,
     "eletronicos": 202,
     "automotivo": 73,
-    "eletronicos_e_gadgets": 945,
+    "eletronicos_e_gadgets": 947,
     "utilidades_praticas": 13,
     "casa_e_decoracao": 2
    }
@@ -6045,8 +6050,8 @@
     "pet": 276,
     "masculino": 100,
     "brinquedos": 10,
-    "eletronicos_e_gadgets": 766,
-    "utilidades_praticas": 261,
+    "eletronicos_e_gadgets": 774,
+    "utilidades_praticas": 263,
     "casa_e_decoracao": 86
    }
   },
@@ -6059,8 +6064,8 @@
     "masculino": 54,
     "brinquedos": 10,
     "automotivo": 23,
-    "eletronicos_e_gadgets": 231,
-    "utilidades_praticas": 157,
+    "eletronicos_e_gadgets": 239,
+    "utilidades_praticas": 158,
     "casa_e_decoracao": 13
    }
   },
@@ -6074,9 +6079,9 @@
     "pet": 88,
     "masculino": 6,
     "casa_fofa": 48,
-    "eletronicos_e_gadgets": 513,
-    "casa_e_decoracao": 2795,
-    "utilidades_praticas": 175
+    "eletronicos_e_gadgets": 531,
+    "casa_e_decoracao": 2809,
+    "utilidades_praticas": 181
    },
    "achados": 5
   },
@@ -6114,9 +6119,9 @@
     "beleza": 2,
     "casa_fofa": 270,
     "autocuidado": 1,
-    "eletronicos_e_gadgets": 4543,
-    "utilidades_praticas": 5609,
-    "casa_e_decoracao": 12538
+    "eletronicos_e_gadgets": 4545,
+    "utilidades_praticas": 5612,
+    "casa_e_decoracao": 12548
    }
   },
   "101209": {
@@ -6141,7 +6146,7 @@
     "lar": 817,
     "masculino": 155,
     "cabelo": 2,
-    "utilidades_praticas": 3198,
+    "utilidades_praticas": 3200,
     "casa_e_decoracao": 19,
     "eletronicos_e_gadgets": 35
    }
@@ -6159,7 +6164,7 @@
    "votos": {
     "automotivo": 406,
     "lar": 6,
-    "utilidades_praticas": 47
+    "utilidades_praticas": 49
    },
    "usos": 2,
    "ultimo_uso": "2026-10-25",
@@ -6227,7 +6232,7 @@
     "autocuidado": 1,
     "casa_e_decoracao": 253,
     "utilidades_praticas": 388,
-    "eletronicos_e_gadgets": 137
+    "eletronicos_e_gadgets": 139
    }
   },
   "102573": {
@@ -6266,8 +6271,8 @@
     "lar": 1595,
     "masculino": 412,
     "eletronicos": 19,
-    "utilidades_praticas": 3734,
-    "casa_e_decoracao": 190,
+    "utilidades_praticas": 3736,
+    "casa_e_decoracao": 193,
     "eletronicos_e_gadgets": 2
    },
    "achados": 3
@@ -6298,9 +6303,9 @@
     "pet": 68,
     "autocuidado": 27,
     "cabelo": 2,
-    "utilidades_praticas": 15885,
-    "eletronicos_e_gadgets": 726,
-    "casa_e_decoracao": 132
+    "utilidades_praticas": 15891,
+    "eletronicos_e_gadgets": 729,
+    "casa_e_decoracao": 134
    }
   },
   "100177": {
@@ -6311,7 +6316,7 @@
     "lar": 3074,
     "pet": 30,
     "utilidades_praticas": 11094,
-    "eletronicos_e_gadgets": 24,
+    "eletronicos_e_gadgets": 25,
     "casa_e_decoracao": 22
    },
    "usos": 1,
@@ -6339,8 +6344,8 @@
     "pet": 40,
     "casa_fofa": 2,
     "moda": 840,
-    "casa_e_decoracao": 207,
-    "utilidades_praticas": 125,
+    "casa_e_decoracao": 209,
+    "utilidades_praticas": 149,
     "eletronicos_e_gadgets": 107
    }
   },
@@ -6355,8 +6360,8 @@
     "pet": 40,
     "casa_fofa": 2,
     "moda": 6,
-    "casa_e_decoracao": 118,
-    "utilidades_praticas": 75,
+    "casa_e_decoracao": 120,
+    "utilidades_praticas": 92,
     "eletronicos_e_gadgets": 4
    }
   },
@@ -6376,7 +6381,7 @@
     "eletronicos": 24,
     "pet": 3,
     "cabelo": 2,
-    "eletronicos_e_gadgets": 74,
+    "eletronicos_e_gadgets": 78,
     "utilidades_praticas": 10,
     "casa_e_decoracao": 4
    }
@@ -6414,7 +6419,7 @@
     "lar": 190,
     "eletronicos": 1,
     "cabelo": 2,
-    "utilidades_praticas": 429,
+    "utilidades_praticas": 431,
     "casa_e_decoracao": 3
    }
   },
@@ -6425,7 +6430,7 @@
     "masculino": 913,
     "lar": 109,
     "cabelo": 1,
-    "utilidades_praticas": 98
+    "utilidades_praticas": 100
    },
    "achados": 2,
    "usos": 1,
@@ -6440,9 +6445,9 @@
     "brinquedos": 8,
     "lar": 123,
     "cabelo": 1,
-    "eletronicos_e_gadgets": 77,
+    "eletronicos_e_gadgets": 81,
     "utilidades_praticas": 38,
-    "casa_e_decoracao": 60
+    "casa_e_decoracao": 61
    },
    "achados": 4
   },
@@ -6464,8 +6469,8 @@
     "eletronicos": 33,
     "brinquedos": 77,
     "automotivo": 49,
-    "utilidades_praticas": 86,
-    "casa_e_decoracao": 80,
+    "utilidades_praticas": 88,
+    "casa_e_decoracao": 81,
     "eletronicos_e_gadgets": 44
    }
   },
@@ -6501,7 +6506,7 @@
     "automotivo": 2,
     "lar": 9,
     "masculino": 1,
-    "eletronicos_e_gadgets": 113,
+    "eletronicos_e_gadgets": 115,
     "casa_e_decoracao": 3,
     "utilidades_praticas": 5
    },
@@ -6555,9 +6560,9 @@
     "brinquedos": 24,
     "masculino": 12,
     "beleza": 43,
-    "casa_e_decoracao": 2404,
-    "utilidades_praticas": 24323,
-    "eletronicos_e_gadgets": 236
+    "casa_e_decoracao": 2421,
+    "utilidades_praticas": 24376,
+    "eletronicos_e_gadgets": 238
    }
   },
   "101138": {
@@ -6567,7 +6572,7 @@
     "lar": 73,
     "masculino": 3,
     "beleza": 40,
-    "utilidades_praticas": 306,
+    "utilidades_praticas": 351,
     "casa_e_decoracao": 528,
     "eletronicos_e_gadgets": 1
    },
@@ -6585,8 +6590,8 @@
     "masculino": 332,
     "casa_fofa": 34,
     "moda": 5,
-    "casa_e_decoracao": 19930,
-    "utilidades_praticas": 1761,
+    "casa_e_decoracao": 20438,
+    "utilidades_praticas": 1765,
     "eletronicos_e_gadgets": 843
    }
   },
@@ -6600,8 +6605,8 @@
     "brinquedos": 22,
     "masculino": 312,
     "moda": 5,
-    "utilidades_praticas": 441,
-    "casa_e_decoracao": 4047,
+    "utilidades_praticas": 443,
+    "casa_e_decoracao": 4252,
     "eletronicos_e_gadgets": 739
    }
   },
@@ -6613,7 +6618,7 @@
     "automotivo": 9,
     "eletronicos": 37,
     "masculino": 190,
-    "casa_e_decoracao": 421,
+    "casa_e_decoracao": 427,
     "utilidades_praticas": 126,
     "eletronicos_e_gadgets": 7
    }
@@ -6638,8 +6643,8 @@
     "masculino": 63,
     "eletronicos": 10,
     "beleza": 1,
-    "casa_e_decoracao": 189,
-    "utilidades_praticas": 89
+    "casa_e_decoracao": 190,
+    "utilidades_praticas": 90
    }
   },
   "101370": {
@@ -6652,7 +6657,7 @@
     "masculino": 4,
     "eletronicos": 10,
     "casa_e_decoracao": 131,
-    "utilidades_praticas": 13
+    "utilidades_praticas": 14
    }
   },
   "100732": {
@@ -6665,8 +6670,8 @@
     "masculino": 444,
     "eletronicos": 1162,
     "beleza": 3,
-    "utilidades_praticas": 1505,
-    "casa_e_decoracao": 1565,
+    "utilidades_praticas": 1547,
+    "casa_e_decoracao": 1597,
     "eletronicos_e_gadgets": 35
    }
   },
@@ -6691,7 +6696,7 @@
     "cabelo": 3,
     "casa_fofa": 2,
     "eletronicos_e_gadgets": 223,
-    "casa_e_decoracao": 137,
+    "casa_e_decoracao": 138,
     "utilidades_praticas": 32
    }
   },
@@ -6735,7 +6740,7 @@
     "pet": 10,
     "automotivo": 7,
     "casa_e_decoracao": 454,
-    "utilidades_praticas": 51,
+    "utilidades_praticas": 53,
     "eletronicos_e_gadgets": 45
    }
   },
@@ -6759,7 +6764,7 @@
     "automotivo": 4,
     "casa_fofa": 4,
     "utilidades_praticas": 101,
-    "eletronicos_e_gadgets": 451,
+    "eletronicos_e_gadgets": 455,
     "casa_e_decoracao": 2
    }
   },
@@ -6785,9 +6790,9 @@
     "eletronicos": 1633,
     "automotivo": 9,
     "brinquedos": 3,
-    "utilidades_praticas": 11321,
+    "utilidades_praticas": 11651,
     "eletronicos_e_gadgets": 57,
-    "casa_e_decoracao": 220
+    "casa_e_decoracao": 222
    }
   },
   "100203": {
@@ -6795,7 +6800,7 @@
    "votos": {
     "lar": 299,
     "masculino": 17,
-    "utilidades_praticas": 451
+    "utilidades_praticas": 491
    },
    "usos": 2,
    "ultimo_uso": "2026-10-18",
@@ -6818,7 +6823,7 @@
     "lar": 93,
     "casa_e_decoracao": 39,
     "eletronicos_e_gadgets": 2,
-    "utilidades_praticas": 433
+    "utilidades_praticas": 435
    },
    "usos": 2,
    "ultimo_uso": "2026-10-23"
@@ -6828,7 +6833,7 @@
    "votos": {
     "lar": 88,
     "eletronicos": 7,
-    "utilidades_praticas": 83,
+    "utilidades_praticas": 90,
     "casa_e_decoracao": 2
    },
    "usos": 15,
@@ -6840,7 +6845,7 @@
    "votos": {
     "lar": 57,
     "eletronicos": 18,
-    "casa_e_decoracao": 13,
+    "casa_e_decoracao": 14,
     "eletronicos_e_gadgets": 4,
     "utilidades_praticas": 5
    },
@@ -6857,9 +6862,9 @@
     "pet": 742,
     "automotivo": 895,
     "moda": 8,
-    "utilidades_praticas": 32994,
-    "eletronicos_e_gadgets": 88,
-    "casa_e_decoracao": 31193
+    "utilidades_praticas": 34049,
+    "eletronicos_e_gadgets": 89,
+    "casa_e_decoracao": 31322
    }
   },
   "101228": {
@@ -6868,8 +6873,8 @@
     "lar": 41,
     "masculino": 93,
     "automotivo": 80,
-    "utilidades_praticas": 116,
-    "casa_e_decoracao": 167
+    "utilidades_praticas": 120,
+    "casa_e_decoracao": 169
    }
   },
   "100198": {
@@ -6877,7 +6882,7 @@
    "votos": {
     "lar": 4969,
     "eletronicos": 1,
-    "utilidades_praticas": 6503,
+    "utilidades_praticas": 6775,
     "eletronicos_e_gadgets": 10,
     "casa_e_decoracao": 7
    }
@@ -6901,7 +6906,7 @@
     "pet": 27,
     "masculino": 10,
     "eletronicos": 22,
-    "utilidades_praticas": 279,
+    "utilidades_praticas": 298,
     "casa_e_decoracao": 21,
     "eletronicos_e_gadgets": 5
    },
@@ -6967,9 +6972,9 @@
     "masculino": 199,
     "pet": 35,
     "automotivo": 71,
-    "utilidades_praticas": 2340,
-    "casa_e_decoracao": 1823,
-    "eletronicos_e_gadgets": 50
+    "utilidades_praticas": 2355,
+    "casa_e_decoracao": 1831,
+    "eletronicos_e_gadgets": 51
    },
    "usos": 2,
    "ultimo_uso": "2026-10-10",
@@ -6996,9 +7001,9 @@
     "casa_fofa": 678,
     "moda": 4,
     "cabelo": 5,
-    "utilidades_praticas": 25855,
-    "eletronicos_e_gadgets": 568,
-    "casa_e_decoracao": 46529
+    "utilidades_praticas": 26249,
+    "eletronicos_e_gadgets": 569,
+    "casa_e_decoracao": 47319
    }
   },
   "101256": {
@@ -7011,8 +7016,8 @@
     "eletronicos": 42,
     "casa_fofa": 4,
     "moda": 4,
-    "casa_e_decoracao": 1849,
-    "utilidades_praticas": 4668,
+    "casa_e_decoracao": 1863,
+    "utilidades_praticas": 4689,
     "eletronicos_e_gadgets": 110
    },
    "achados": 5
@@ -7030,8 +7035,8 @@
     "automotivo": 9,
     "eletronicos": 1537,
     "eletronicos_e_gadgets": 3,
-    "casa_e_decoracao": 49,
-    "utilidades_praticas": 35
+    "casa_e_decoracao": 50,
+    "utilidades_praticas": 37
    }
   },
   "100212": {
@@ -7041,7 +7046,7 @@
     "pet": 1,
     "eletronicos": 42,
     "brinquedos": 3,
-    "utilidades_praticas": 143,
+    "utilidades_praticas": 148,
     "casa_e_decoracao": 61,
     "eletronicos_e_gadgets": 19
    }
@@ -7062,8 +7067,8 @@
     "lar": 5221,
     "automotivo": 587,
     "pet": 5,
-    "casa_e_decoracao": 4646,
-    "utilidades_praticas": 2927,
+    "casa_e_decoracao": 4674,
+    "utilidades_praticas": 2928,
     "eletronicos_e_gadgets": 15
    },
    "achados": 19,
@@ -7074,7 +7079,7 @@
    "nivel": 2,
    "votos": {
     "lar": 10,
-    "utilidades_praticas": 11
+    "utilidades_praticas": 13
    }
   },
   "101233": {
@@ -7085,7 +7090,7 @@
     "eletronicos": 46,
     "masculino": 371,
     "pet": 17,
-    "utilidades_praticas": 14136,
+    "utilidades_praticas": 14740,
     "casa_e_decoracao": 12
    },
    "achados": 22,
@@ -7102,8 +7107,8 @@
     "masculino": 712,
     "brinquedos": 22,
     "moda": 8,
-    "utilidades_praticas": 1703,
-    "casa_e_decoracao": 13403,
+    "utilidades_praticas": 1957,
+    "casa_e_decoracao": 13476,
     "eletronicos_e_gadgets": 4
    },
    "achados": 51,
@@ -7119,8 +7124,8 @@
     "automotivo": 5,
     "masculino": 13,
     "pet": 599,
-    "utilidades_praticas": 821,
-    "casa_e_decoracao": 117
+    "utilidades_praticas": 901,
+    "casa_e_decoracao": 118
    }
   },
   "100209": {
@@ -7171,7 +7176,7 @@
     "eletronicos": 13,
     "lar": 2640,
     "cabelo": 1,
-    "eletronicos_e_gadgets": 18,
+    "eletronicos_e_gadgets": 19,
     "casa_e_decoracao": 3765,
     "utilidades_praticas": 22
    }
@@ -7205,7 +7210,7 @@
    "votos": {
     "automotivo": 5157,
     "eletronicos": 130,
-    "eletronicos_e_gadgets": 369,
+    "eletronicos_e_gadgets": 371,
     "utilidades_praticas": 25
    }
   },
@@ -7219,7 +7224,7 @@
     "pet": 10,
     "lar": 4,
     "eletronicos_e_gadgets": 63,
-    "utilidades_praticas": 405
+    "utilidades_praticas": 408
    },
    "usos": 2,
    "ultimo_uso": "2026-10-13"
@@ -7245,7 +7250,7 @@
     "eletronicos": 58,
     "brinquedos": 9,
     "casa_fofa": 1,
-    "eletronicos_e_gadgets": 303,
+    "eletronicos_e_gadgets": 314,
     "utilidades_praticas": 230,
     "casa_e_decoracao": 11
    }
@@ -7256,8 +7261,8 @@
     "automotivo": 1124,
     "lar": 48,
     "eletronicos": 1,
-    "utilidades_praticas": 126,
-    "casa_e_decoracao": 38
+    "utilidades_praticas": 130,
+    "casa_e_decoracao": 39
    },
    "achados": 1
   },
@@ -7288,7 +7293,7 @@
     "pet": 1,
     "brinquedos": 6,
     "utilidades_praticas": 81,
-    "eletronicos_e_gadgets": 96
+    "eletronicos_e_gadgets": 97
    }
   },
   "102211": {
@@ -7309,7 +7314,7 @@
     "lar": 214,
     "brinquedos": 21,
     "casa_fofa": 6,
-    "eletronicos_e_gadgets": 423,
+    "eletronicos_e_gadgets": 438,
     "casa_e_decoracao": 61
    },
    "usos": 3,
@@ -7352,9 +7357,9 @@
     "pet": 23,
     "moda": 4,
     "casa_fofa": 15,
-    "eletronicos_e_gadgets": 808,
+    "eletronicos_e_gadgets": 813,
     "casa_e_decoracao": 223,
-    "utilidades_praticas": 8
+    "utilidades_praticas": 9
    }
   },
   "102536": {
@@ -7407,7 +7412,7 @@
     "pet": 1,
     "autocuidado": 1,
     "eletronicos_e_gadgets": 238,
-    "utilidades_praticas": 29
+    "utilidades_praticas": 30
    }
   },
   "100189": {
@@ -7428,7 +7433,7 @@
     "automotivo": 2156,
     "brinquedos": 43,
     "lar": 16,
-    "eletronicos_e_gadgets": 1027,
+    "eletronicos_e_gadgets": 1028,
     "casa_e_decoracao": 108,
     "utilidades_praticas": 13
    }
@@ -7443,7 +7448,7 @@
     "brinquedos": 1,
     "pet": 29,
     "eletronicos_e_gadgets": 50,
-    "utilidades_praticas": 121
+    "utilidades_praticas": 122
    },
    "achados": 1
   },
@@ -7525,9 +7530,9 @@
     "casa_fofa": 73,
     "autocuidado": 5,
     "cabelo": 1,
-    "utilidades_praticas": 2915,
+    "utilidades_praticas": 2917,
     "eletronicos_e_gadgets": 77,
-    "casa_e_decoracao": 12742
+    "casa_e_decoracao": 12857
    }
   },
   "101175": {
@@ -7562,7 +7567,7 @@
    "votos": {
     "lar": 6190,
     "casa_e_decoracao": 10327,
-    "utilidades_praticas": 3
+    "utilidades_praticas": 4
    },
    "usos": 4,
    "ultimo_uso": "2026-10-31",
@@ -7575,7 +7580,7 @@
     "masculino": 28,
     "eletronicos": 346,
     "automotivo": 291,
-    "eletronicos_e_gadgets": 242,
+    "eletronicos_e_gadgets": 248,
     "casa_e_decoracao": 15,
     "utilidades_praticas": 33
    }
@@ -7589,7 +7594,7 @@
     "eletronicos": 15,
     "automotivo": 7,
     "moda": 1,
-    "casa_e_decoracao": 261,
+    "casa_e_decoracao": 264,
     "utilidades_praticas": 12,
     "eletronicos_e_gadgets": 7
    }
@@ -7626,9 +7631,9 @@
     "brinquedos": 2,
     "casa_fofa": 1,
     "cabelo": 5,
-    "utilidades_praticas": 4635,
-    "eletronicos_e_gadgets": 131,
-    "casa_e_decoracao": 3931
+    "utilidades_praticas": 4703,
+    "eletronicos_e_gadgets": 132,
+    "casa_e_decoracao": 3990
    },
    "achados": 16,
    "usos": 1,
@@ -7645,8 +7650,8 @@
     "pet": 29,
     "moda": 347,
     "casa_fofa": 6,
-    "eletronicos_e_gadgets": 307,
-    "casa_e_decoracao": 1314,
+    "eletronicos_e_gadgets": 317,
+    "casa_e_decoracao": 1332,
     "utilidades_praticas": 70
    }
   },
@@ -7661,11 +7666,11 @@
     "pet": 29,
     "moda": 321,
     "casa_fofa": 3,
-    "eletronicos_e_gadgets": 290,
-    "casa_e_decoracao": 948,
+    "eletronicos_e_gadgets": 300,
+    "casa_e_decoracao": 956,
     "utilidades_praticas": 19
    },
-   "achados": 17,
+   "achados": 18,
    "usos": 1,
    "ultimo_uso": "2026-10-12"
   },
@@ -7677,8 +7682,8 @@
     "eletronicos": 175,
     "masculino": 10,
     "pet": 172,
-    "casa_e_decoracao": 692,
-    "utilidades_praticas": 178
+    "casa_e_decoracao": 694,
+    "utilidades_praticas": 186
    }
   },
   "101199": {
@@ -7691,8 +7696,8 @@
     "brinquedos": 9,
     "pet": 12,
     "utilidades_praticas": 96,
-    "eletronicos_e_gadgets": 300,
-    "casa_e_decoracao": 63
+    "eletronicos_e_gadgets": 302,
+    "casa_e_decoracao": 65
    }
   },
   "100274": {
@@ -7706,11 +7711,11 @@
     "brinquedos": 6,
     "cabelo": 1,
     "casa_fofa": 5,
-    "eletronicos_e_gadgets": 2513,
+    "eletronicos_e_gadgets": 2516,
     "utilidades_praticas": 51,
-    "casa_e_decoracao": 159
+    "casa_e_decoracao": 161
    },
-   "achados": 3
+   "achados": 4
   },
   "101238": {
    "nivel": 2,
@@ -7720,8 +7725,8 @@
     "automotivo": 6,
     "eletronicos": 3,
     "casa_fofa": 1,
-    "casa_e_decoracao": 41,
-    "utilidades_praticas": 42
+    "casa_e_decoracao": 42,
+    "utilidades_praticas": 44
    }
   },
   "100676": {
@@ -7734,9 +7739,9 @@
     "lar": 26,
     "brinquedos": 53,
     "casa_fofa": 3,
-    "casa_e_decoracao": 78,
-    "utilidades_praticas": 16,
-    "eletronicos_e_gadgets": 25
+    "casa_e_decoracao": 79,
+    "utilidades_praticas": 17,
+    "eletronicos_e_gadgets": 26
    }
   },
   "100961": {
@@ -7749,9 +7754,9 @@
     "lar": 16,
     "brinquedos": 53,
     "casa_fofa": 3,
-    "casa_e_decoracao": 78,
-    "utilidades_praticas": 16,
-    "eletronicos_e_gadgets": 15
+    "casa_e_decoracao": 79,
+    "utilidades_praticas": 17,
+    "eletronicos_e_gadgets": 16
    }
   },
   "100918": {
@@ -7784,9 +7789,9 @@
     "lar": 383,
     "eletronicos": 62,
     "masculino": 34,
-    "utilidades_praticas": 1647,
-    "casa_e_decoracao": 222,
-    "eletronicos_e_gadgets": 13
+    "utilidades_praticas": 1665,
+    "casa_e_decoracao": 225,
+    "eletronicos_e_gadgets": 15
    },
    "usos": 1,
    "ultimo_uso": "2026-10-19"
@@ -7796,8 +7801,8 @@
    "votos": {
     "automotivo": 480,
     "lar": 21,
-    "casa_e_decoracao": 891,
-    "utilidades_praticas": 226,
+    "casa_e_decoracao": 919,
+    "utilidades_praticas": 230,
     "eletronicos_e_gadgets": 3
    },
    "achados": 1
@@ -7811,7 +7816,7 @@
     "eletronicos": 24,
     "moda": 92,
     "casa_e_decoracao": 22,
-    "utilidades_praticas": 36,
+    "utilidades_praticas": 39,
     "eletronicos_e_gadgets": 27
    }
   },
@@ -7824,7 +7829,7 @@
     "eletronicos": 13,
     "moda": 10,
     "casa_e_decoracao": 19,
-    "utilidades_praticas": 35,
+    "utilidades_praticas": 38,
     "eletronicos_e_gadgets": 27
    }
   },
@@ -7843,7 +7848,7 @@
     "masculino": 5513,
     "casa_e_decoracao": 10,
     "eletronicos_e_gadgets": 3,
-    "utilidades_praticas": 1
+    "utilidades_praticas": 2
    }
   },
   "102521": {
@@ -7866,9 +7871,9 @@
     "eletronicos": 270,
     "masculino": 2,
     "pet": 2,
-    "utilidades_praticas": 3421,
+    "utilidades_praticas": 3426,
     "eletronicos_e_gadgets": 230,
-    "casa_e_decoracao": 1105
+    "casa_e_decoracao": 1116
    },
    "usos": 3,
    "ultimo_uso": "2026-10-27",
@@ -7893,7 +7898,7 @@
     "pet": 5,
     "brinquedos": 5,
     "casa_fofa": 1,
-    "eletronicos_e_gadgets": 467,
+    "eletronicos_e_gadgets": 491,
     "casa_e_decoracao": 89,
     "utilidades_praticas": 244
    }
@@ -7930,7 +7935,7 @@
     "brinquedos": 5,
     "masculino": 5,
     "casa_fofa": 1,
-    "eletronicos_e_gadgets": 357,
+    "eletronicos_e_gadgets": 381,
     "casa_e_decoracao": 59,
     "utilidades_praticas": 215
    }
@@ -7960,8 +7965,8 @@
     "autocuidado": 10,
     "moda": 27,
     "casa_fofa": 1,
-    "utilidades_praticas": 1018,
-    "casa_e_decoracao": 147,
+    "utilidades_praticas": 1098,
+    "casa_e_decoracao": 151,
     "eletronicos_e_gadgets": 251
    }
   },
@@ -7976,8 +7981,8 @@
     "brinquedos": 1,
     "autocuidado": 10,
     "moda": 3,
-    "utilidades_praticas": 865,
-    "casa_e_decoracao": 140,
+    "utilidades_praticas": 943,
+    "casa_e_decoracao": 144,
     "eletronicos_e_gadgets": 250
    }
   },
@@ -7987,7 +7992,7 @@
     "automotivo": 73,
     "masculino": 1007,
     "moda": 3,
-    "utilidades_praticas": 26
+    "utilidades_praticas": 28
    },
    "usos": 1,
    "ultimo_uso": "2026-10-19"
@@ -8019,7 +8024,7 @@
     "eletronicos": 33,
     "moda": 5,
     "casa_e_decoracao": 73,
-    "utilidades_praticas": 25,
+    "utilidades_praticas": 32,
     "eletronicos_e_gadgets": 88
    }
   },
@@ -8038,7 +8043,8 @@
     "automotivo": 122,
     "eletronicos": 1,
     "pet": 1,
-    "casa_e_decoracao": 25
+    "casa_e_decoracao": 25,
+    "eletronicos_e_gadgets": 4
    }
   },
   "100338": {
@@ -8050,7 +8056,7 @@
     "eletronicos": 2,
     "casa_e_decoracao": 9,
     "eletronicos_e_gadgets": 2,
-    "utilidades_praticas": 2
+    "utilidades_praticas": 4
    }
   },
   "100569": {
@@ -8084,8 +8090,8 @@
     "autocuidado": 5,
     "moda": 19,
     "cabelo": 1,
-    "utilidades_praticas": 143,
-    "casa_e_decoracao": 110,
+    "utilidades_praticas": 147,
+    "casa_e_decoracao": 112,
     "eletronicos_e_gadgets": 81
    }
   },
@@ -8100,9 +8106,9 @@
     "lar": 24,
     "cabelo": 1,
     "moda": 7,
-    "casa_e_decoracao": 85,
+    "casa_e_decoracao": 87,
     "eletronicos_e_gadgets": 37,
-    "utilidades_praticas": 29
+    "utilidades_praticas": 30
    },
    "usos": 2,
    "ultimo_uso": "2026-10-22"
@@ -8123,7 +8129,7 @@
     "pet": 8,
     "brinquedos": 8,
     "lar": 3,
-    "eletronicos_e_gadgets": 26,
+    "eletronicos_e_gadgets": 27,
     "casa_e_decoracao": 5
    }
   },
@@ -8164,7 +8170,8 @@
     "automotivo": 12,
     "brinquedos": 7,
     "eletronicos": 60,
-    "utilidades_praticas": 1
+    "utilidades_praticas": 2,
+    "eletronicos_e_gadgets": 1
    }
   },
   "100568": {
@@ -8226,7 +8233,7 @@
     "brinquedos": 7,
     "eletronicos_e_gadgets": 62,
     "casa_e_decoracao": 52,
-    "utilidades_praticas": 42
+    "utilidades_praticas": 54
    }
   },
   "100945": {
@@ -8246,7 +8253,7 @@
     "eletronicos": 13,
     "automotivo": 2,
     "moda": 10,
-    "utilidades_praticas": 16,
+    "utilidades_praticas": 18,
     "eletronicos_e_gadgets": 24,
     "casa_e_decoracao": 8
    },
@@ -8261,8 +8268,8 @@
     "lar": 9532,
     "brinquedos": 1,
     "casa_fofa": 58,
-    "casa_e_decoracao": 7712,
-    "utilidades_praticas": 3268
+    "casa_e_decoracao": 7914,
+    "utilidades_praticas": 3270
    },
    "achados": 39,
    "usos": 4,
@@ -8287,7 +8294,7 @@
     "masculino": 122,
     "eletronicos": 301,
     "automotivo": 8,
-    "eletronicos_e_gadgets": 322
+    "eletronicos_e_gadgets": 323
    }
   },
   "100034": {
@@ -8302,7 +8309,7 @@
     "moda": 20,
     "casa_e_decoracao": 103,
     "eletronicos_e_gadgets": 72,
-    "utilidades_praticas": 168
+    "utilidades_praticas": 179
    }
   },
   "100160": {
@@ -8343,7 +8350,7 @@
     "masculino": 5801,
     "eletronicos": 11226,
     "automotivo": 1267,
-    "eletronicos_e_gadgets": 10478,
+    "eletronicos_e_gadgets": 10483,
     "casa_e_decoracao": 2
    }
   },
@@ -8353,7 +8360,7 @@
     "masculino": 4161,
     "eletronicos": 11135,
     "automotivo": 4,
-    "eletronicos_e_gadgets": 10285
+    "eletronicos_e_gadgets": 10289
    }
   },
   "100534": {
@@ -8362,8 +8369,8 @@
     "masculino": 4367,
     "eletronicos": 1278,
     "moda": 213,
-    "casa_e_decoracao": 313,
-    "eletronicos_e_gadgets": 1444,
+    "casa_e_decoracao": 314,
+    "eletronicos_e_gadgets": 1445,
     "utilidades_praticas": 10
    }
   },
@@ -8573,7 +8580,7 @@
     "lar": 979,
     "automotivo": 42,
     "pet": 1,
-    "eletronicos_e_gadgets": 2397,
+    "eletronicos_e_gadgets": 2404,
     "utilidades_praticas": 2125
    }
   },
@@ -8584,7 +8591,7 @@
     "lar": 967,
     "automotivo": 31,
     "pet": 1,
-    "eletronicos_e_gadgets": 2375,
+    "eletronicos_e_gadgets": 2382,
     "utilidades_praticas": 1976
    },
    "achados": 42
@@ -8596,7 +8603,7 @@
     "automotivo": 673,
     "lar": 234,
     "masculino": 1,
-    "eletronicos_e_gadgets": 13999,
+    "eletronicos_e_gadgets": 14005,
     "utilidades_praticas": 650
    },
    "usos": 1,
@@ -8613,8 +8620,8 @@
     "pet": 8,
     "autocuidado": 24,
     "cabelo": 2,
-    "eletronicos_e_gadgets": 229,
-    "utilidades_praticas": 168,
+    "eletronicos_e_gadgets": 231,
+    "utilidades_praticas": 171,
     "casa_e_decoracao": 47
    }
   },
@@ -8627,7 +8634,7 @@
     "brinquedos": 15,
     "eletronicos_e_gadgets": 415,
     "utilidades_praticas": 4330,
-    "casa_e_decoracao": 63
+    "casa_e_decoracao": 65
    },
    "achados": 42
   },
@@ -8674,7 +8681,7 @@
     "masculino": 57,
     "moda": 2,
     "casa_e_decoracao": 35,
-    "utilidades_praticas": 36,
+    "utilidades_praticas": 38,
     "eletronicos_e_gadgets": 31
    },
    "achados": 14,
@@ -8692,7 +8699,7 @@
     "eletronicos": 18,
     "casa_fofa": 2,
     "eletronicos_e_gadgets": 52,
-    "casa_e_decoracao": 101,
+    "casa_e_decoracao": 102,
     "utilidades_praticas": 11
    }
   },
@@ -8738,8 +8745,8 @@
     "automotivo": 32,
     "beleza": 1,
     "eletronicos_e_gadgets": 461,
-    "casa_e_decoracao": 364,
-    "utilidades_praticas": 40
+    "casa_e_decoracao": 365,
+    "utilidades_praticas": 41
    }
   },
   "101396": {
@@ -8752,8 +8759,8 @@
     "automotivo": 28,
     "pet": 4,
     "eletronicos_e_gadgets": 376,
-    "casa_e_decoracao": 226,
-    "utilidades_praticas": 28
+    "casa_e_decoracao": 227,
+    "utilidades_praticas": 29
    }
   },
   "100532": {
@@ -8807,7 +8814,7 @@
     "masculino": 4,
     "automotivo": 4,
     "lar": 8,
-    "utilidades_praticas": 6,
+    "utilidades_praticas": 7,
     "eletronicos_e_gadgets": 8
    },
    "achados": 27,
@@ -8850,7 +8857,7 @@
     "masculino": 2,
     "casa_fofa": 19,
     "cabelo": 1,
-    "casa_e_decoracao": 3490,
+    "casa_e_decoracao": 3528,
     "utilidades_praticas": 1878,
     "eletronicos_e_gadgets": 14
    },
@@ -8922,7 +8929,7 @@
     "eletronicos": 58,
     "pet": 138,
     "lar": 89,
-    "utilidades_praticas": 91,
+    "utilidades_praticas": 92,
     "casa_e_decoracao": 62,
     "eletronicos_e_gadgets": 29
    },
@@ -8979,11 +8986,11 @@
     "pet": 12,
     "eletronicos": 10,
     "casa_fofa": 1,
-    "utilidades_praticas": 4788,
-    "casa_e_decoracao": 7323,
+    "utilidades_praticas": 5044,
+    "casa_e_decoracao": 7511,
     "eletronicos_e_gadgets": 37
    },
-   "achados": 43
+   "achados": 44
   },
   "100740": {
    "nivel": 1,
@@ -9002,7 +9009,7 @@
     "pet": 5,
     "moda": 4,
     "casa_fofa": 15,
-    "eletronicos_e_gadgets": 685,
+    "eletronicos_e_gadgets": 686,
     "casa_e_decoracao": 155,
     "utilidades_praticas": 6
    },
@@ -9033,8 +9040,8 @@
     "eletronicos": 762,
     "lar": 8455,
     "casa_fofa": 2,
-    "eletronicos_e_gadgets": 490,
-    "utilidades_praticas": 28221,
+    "eletronicos_e_gadgets": 509,
+    "utilidades_praticas": 28224,
     "casa_e_decoracao": 114
    }
   },
@@ -9045,7 +9052,7 @@
     "eletronicos": 748,
     "lar": 5991,
     "casa_fofa": 2,
-    "eletronicos_e_gadgets": 488,
+    "eletronicos_e_gadgets": 507,
     "utilidades_praticas": 20509,
     "casa_e_decoracao": 104
    },
@@ -9081,8 +9088,8 @@
     "masculino": 8,
     "lar": 41,
     "casa_fofa": 26,
-    "eletronicos_e_gadgets": 523,
-    "utilidades_praticas": 6,
+    "eletronicos_e_gadgets": 544,
+    "utilidades_praticas": 7,
     "casa_e_decoracao": 36
    },
    "achados": 1
@@ -9187,7 +9194,7 @@
     "pet": 1,
     "lar": 3,
     "utilidades_praticas": 13,
-    "eletronicos_e_gadgets": 318,
+    "eletronicos_e_gadgets": 320,
     "casa_e_decoracao": 135
    }
   },
@@ -9199,7 +9206,7 @@
     "masculino": 39,
     "lar": 3,
     "utilidades_praticas": 12,
-    "eletronicos_e_gadgets": 216,
+    "eletronicos_e_gadgets": 218,
     "casa_e_decoracao": 3
    }
   },
@@ -9209,7 +9216,7 @@
     "automotivo": 31,
     "lar": 19,
     "eletronicos": 16,
-    "eletronicos_e_gadgets": 55,
+    "eletronicos_e_gadgets": 59,
     "casa_e_decoracao": 4
    }
   },
@@ -9240,7 +9247,7 @@
    "nivel": 2,
    "votos": {
     "lar": 521,
-    "utilidades_praticas": 806
+    "utilidades_praticas": 823
    },
    "usos": 1,
    "ultimo_uso": "2026-10-22",
@@ -9252,7 +9259,7 @@
     "lar": 123,
     "masculino": 141,
     "pet": 7,
-    "utilidades_praticas": 275
+    "utilidades_praticas": 277
    }
   },
   "102523": {
@@ -9274,7 +9281,7 @@
     "masculino": 2547,
     "eletronicos": 24,
     "automotivo": 21,
-    "utilidades_praticas": 8970,
+    "utilidades_praticas": 8972,
     "casa_e_decoracao": 6,
     "eletronicos_e_gadgets": 4
    },
@@ -9287,7 +9294,7 @@
    "votos": {
     "lar": 29,
     "masculino": 12,
-    "utilidades_praticas": 68
+    "utilidades_praticas": 69
    }
   },
   "101227": {
@@ -9321,8 +9328,8 @@
     "automotivo": 121,
     "lar": 53,
     "casa_fofa": 7,
-    "eletronicos_e_gadgets": 15352,
-    "casa_e_decoracao": 78,
+    "eletronicos_e_gadgets": 15358,
+    "casa_e_decoracao": 79,
     "utilidades_praticas": 28
    }
   },
@@ -9334,8 +9341,8 @@
     "lar": 33,
     "automotivo": 18,
     "casa_fofa": 7,
-    "casa_e_decoracao": 35,
-    "eletronicos_e_gadgets": 139,
+    "casa_e_decoracao": 36,
+    "eletronicos_e_gadgets": 143,
     "utilidades_praticas": 16
    }
   },
@@ -9347,8 +9354,8 @@
     "lar": 32,
     "automotivo": 12,
     "casa_fofa": 6,
-    "casa_e_decoracao": 31,
-    "eletronicos_e_gadgets": 81
+    "casa_e_decoracao": 32,
+    "eletronicos_e_gadgets": 82
    },
    "achados": 1,
    "usos": 2,
@@ -9362,7 +9369,7 @@
     "automotivo": 5,
     "lar": 1,
     "casa_fofa": 1,
-    "eletronicos_e_gadgets": 35,
+    "eletronicos_e_gadgets": 37,
     "utilidades_praticas": 16,
     "casa_e_decoracao": 4
    },
@@ -9378,8 +9385,8 @@
     "lar": 5,
     "automotivo": 11,
     "casa_fofa": 4,
-    "utilidades_praticas": 18,
-    "eletronicos_e_gadgets": 19
+    "utilidades_praticas": 19,
+    "eletronicos_e_gadgets": 21
    },
    "achados": 4,
    "usos": 3,
@@ -9413,8 +9420,8 @@
     "eletronicos": 393,
     "automotivo": 37,
     "autocuidado": 5,
-    "utilidades_praticas": 121,
-    "eletronicos_e_gadgets": 503,
+    "utilidades_praticas": 172,
+    "eletronicos_e_gadgets": 504,
     "casa_e_decoracao": 28
    }
   },
@@ -9426,7 +9433,7 @@
     "eletronicos": 20,
     "pet": 2,
     "masculino": 4,
-    "utilidades_praticas": 62,
+    "utilidades_praticas": 102,
     "casa_e_decoracao": 11,
     "eletronicos_e_gadgets": 10
    }
@@ -9449,7 +9456,7 @@
     "lar": 131,
     "pet": 3,
     "brinquedos": 7,
-    "eletronicos_e_gadgets": 13428,
+    "eletronicos_e_gadgets": 13436,
     "utilidades_praticas": 87,
     "casa_e_decoracao": 35
    },
@@ -9461,7 +9468,7 @@
     "masculino": 148,
     "eletronicos": 86,
     "automotivo": 7,
-    "eletronicos_e_gadgets": 147,
+    "eletronicos_e_gadgets": 148,
     "casa_e_decoracao": 2
    }
   },
@@ -9489,7 +9496,7 @@
     "automotivo": 3,
     "eletronicos": 31,
     "casa_e_decoracao": 61,
-    "utilidades_praticas": 23,
+    "utilidades_praticas": 28,
     "eletronicos_e_gadgets": 84
    },
    "usos": 2,
@@ -9517,7 +9524,7 @@
     "autocuidado": 1,
     "casa_e_decoracao": 63,
     "eletronicos_e_gadgets": 9,
-    "utilidades_praticas": 10
+    "utilidades_praticas": 11
    }
   },
   "100109": {
@@ -9611,8 +9618,8 @@
     "lar": 327,
     "eletronicos": 22,
     "brinquedos": 3,
-    "eletronicos_e_gadgets": 391,
-    "utilidades_praticas": 1304,
+    "eletronicos_e_gadgets": 393,
+    "utilidades_praticas": 1307,
     "casa_e_decoracao": 17
    },
    "achados": 13,
@@ -9626,8 +9633,8 @@
     "masculino": 3,
     "eletronicos": 21,
     "lar": 4,
-    "eletronicos_e_gadgets": 41,
-    "utilidades_praticas": 19
+    "eletronicos_e_gadgets": 43,
+    "utilidades_praticas": 21
    }
   },
   "102522": {
@@ -9694,7 +9701,7 @@
     "eletronicos": 12,
     "lar": 1863,
     "cabelo": 1,
-    "eletronicos_e_gadgets": 18,
+    "eletronicos_e_gadgets": 19,
     "casa_e_decoracao": 2818
    },
    "usos": 1,
@@ -9707,11 +9714,11 @@
     "brinquedos": 11,
     "eletronicos": 10,
     "lar": 72,
-    "casa_e_decoracao": 523,
+    "casa_e_decoracao": 525,
     "utilidades_praticas": 1,
     "eletronicos_e_gadgets": 12
    },
-   "achados": 1
+   "achados": 2
   },
   "100925": {
    "nivel": 2,
@@ -9836,9 +9843,9 @@
     "masculino": 75,
     "lar": 280,
     "eletronicos": 14,
-    "utilidades_praticas": 724,
+    "utilidades_praticas": 758,
     "eletronicos_e_gadgets": 37,
-    "casa_e_decoracao": 101
+    "casa_e_decoracao": 103
    }
   },
   "100679": {
@@ -9851,9 +9858,9 @@
     "lar": 160,
     "masculino": 2,
     "casa_fofa": 17,
-    "eletronicos_e_gadgets": 63,
-    "casa_e_decoracao": 284,
-    "utilidades_praticas": 131
+    "eletronicos_e_gadgets": 66,
+    "casa_e_decoracao": 286,
+    "utilidades_praticas": 134
    }
   },
   "100982": {
@@ -9863,8 +9870,8 @@
     "lar": 29,
     "brinquedos": 20,
     "masculino": 1,
-    "casa_e_decoracao": 115,
-    "utilidades_praticas": 115
+    "casa_e_decoracao": 116,
+    "utilidades_praticas": 118
    },
    "achados": 1
   },
@@ -9874,7 +9881,7 @@
     "automotivo": 258,
     "pet": 10,
     "masculino": 90,
-    "utilidades_praticas": 21
+    "utilidades_praticas": 32
    },
    "achados": 1
   },
@@ -9886,7 +9893,7 @@
     "lar": 60,
     "pet": 1,
     "moda": 24,
-    "utilidades_praticas": 151,
+    "utilidades_praticas": 153,
     "casa_e_decoracao": 7
    }
   },
@@ -9898,7 +9905,7 @@
     "lar": 35,
     "pet": 1,
     "moda": 24,
-    "utilidades_praticas": 129,
+    "utilidades_praticas": 131,
     "casa_e_decoracao": 4
    }
   },
@@ -9908,7 +9915,7 @@
     "automotivo": 185,
     "eletronicos": 2,
     "eletronicos_e_gadgets": 1,
-    "utilidades_praticas": 2
+    "utilidades_praticas": 3
    },
    "usos": 1,
    "ultimo_uso": "2026-10-26"
@@ -9931,8 +9938,8 @@
     "brinquedos": 19,
     "pet": 724,
     "masculino": 1,
-    "casa_e_decoracao": 198,
-    "utilidades_praticas": 10626,
+    "casa_e_decoracao": 203,
+    "utilidades_praticas": 10633,
     "eletronicos_e_gadgets": 25
    },
    "achados": 10
@@ -9955,8 +9962,8 @@
     "lar": 6,
     "masculino": 16,
     "eletronicos": 12,
-    "casa_e_decoracao": 65,
-    "utilidades_praticas": 55
+    "casa_e_decoracao": 67,
+    "utilidades_praticas": 67
    },
    "achados": 1
   },
@@ -9976,8 +9983,8 @@
     "masculino": 26,
     "eletronicos": 5,
     "pet": 3,
-    "casa_e_decoracao": 14607,
-    "utilidades_praticas": 616
+    "casa_e_decoracao": 14664,
+    "utilidades_praticas": 650
    },
    "achados": 29
   },
@@ -9998,7 +10005,7 @@
     "lar": 255,
     "masculino": 13,
     "utilidades_praticas": 195,
-    "casa_e_decoracao": 777
+    "casa_e_decoracao": 778
    }
   },
   "102518": {
@@ -10008,7 +10015,7 @@
     "lar": 55,
     "pet": 29,
     "casa_e_decoracao": 50,
-    "utilidades_praticas": 2
+    "utilidades_praticas": 4
    },
    "usos": 1,
    "ultimo_uso": "2026-10-20"
@@ -10020,7 +10027,7 @@
     "eletronicos": 59,
     "lar": 22,
     "masculino": 1,
-    "eletronicos_e_gadgets": 43
+    "eletronicos_e_gadgets": 44
    },
    "usos": 1,
    "ultimo_uso": "2026-10-10"
@@ -10073,7 +10080,7 @@
     "pet": 230,
     "eletronicos": 218,
     "masculino": 8,
-    "utilidades_praticas": 101,
+    "utilidades_praticas": 102,
     "eletronicos_e_gadgets": 366,
     "casa_e_decoracao": 3
    }
@@ -10085,7 +10092,7 @@
     "eletronicos": 147,
     "utilidades_praticas": 6,
     "casa_e_decoracao": 7,
-    "eletronicos_e_gadgets": 260
+    "eletronicos_e_gadgets": 284
    }
   },
   "101295": {
@@ -10107,7 +10114,7 @@
    "votos": {
     "automotivo": 10,
     "eletronicos": 491,
-    "eletronicos_e_gadgets": 616
+    "eletronicos_e_gadgets": 634
    }
   },
   "101143": {
@@ -10118,9 +10125,9 @@
     "eletronicos": 48,
     "masculino": 4,
     "pet": 29,
-    "casa_e_decoracao": 690,
+    "casa_e_decoracao": 692,
     "utilidades_praticas": 794,
-    "eletronicos_e_gadgets": 78
+    "eletronicos_e_gadgets": 79
    },
    "achados": 6,
    "usos": 3,
@@ -10133,7 +10140,7 @@
     "pet": 10,
     "automotivo": 6,
     "masculino": 2,
-    "casa_e_decoracao": 161,
+    "casa_e_decoracao": 162,
     "utilidades_praticas": 180
    }
   },
@@ -10146,8 +10153,8 @@
     "brinquedos": 20,
     "eletronicos": 2,
     "masculino": 11,
-    "casa_e_decoracao": 5159,
-    "utilidades_praticas": 1070,
+    "casa_e_decoracao": 5319,
+    "utilidades_praticas": 1076,
     "eletronicos_e_gadgets": 60
    },
    "achados": 13
@@ -10223,7 +10230,7 @@
     "lar": 114,
     "automotivo": 39,
     "masculino": 1,
-    "eletronicos_e_gadgets": 792,
+    "eletronicos_e_gadgets": 813,
     "utilidades_praticas": 9,
     "casa_e_decoracao": 13
    },
@@ -10305,8 +10312,8 @@
     "beleza": 4,
     "autocuidado": 500,
     "casa_e_decoracao": 842,
-    "utilidades_praticas": 19921,
-    "eletronicos_e_gadgets": 108
+    "utilidades_praticas": 19926,
+    "eletronicos_e_gadgets": 109
    }
   },
   "100133": {
@@ -10315,7 +10322,7 @@
     "masculino": 847,
     "eletronicos": 48,
     "pet": 14,
-    "eletronicos_e_gadgets": 38,
+    "eletronicos_e_gadgets": 39,
     "casa_e_decoracao": 3
    },
    "usos": 1,
@@ -10388,7 +10395,7 @@
    "votos": {
     "automotivo": 141,
     "eletronicos": 44,
-    "eletronicos_e_gadgets": 43
+    "eletronicos_e_gadgets": 44
    }
   },
   "100280": {
@@ -10399,7 +10406,7 @@
     "eletronicos": 783,
     "moda": 12,
     "utilidades_praticas": 2,
-    "eletronicos_e_gadgets": 28
+    "eletronicos_e_gadgets": 31
    }
   },
   "100289": {
@@ -10467,7 +10474,7 @@
     "autocuidado": 1,
     "beleza": 4,
     "casa_e_decoracao": 34,
-    "utilidades_praticas": 32,
+    "utilidades_praticas": 46,
     "eletronicos_e_gadgets": 52
    }
   },
@@ -10481,7 +10488,7 @@
     "lar": 7,
     "casa_fofa": 1,
     "moda": 1,
-    "casa_e_decoracao": 24,
+    "casa_e_decoracao": 25,
     "eletronicos_e_gadgets": 338
    }
   },
@@ -10502,7 +10509,7 @@
     "automotivo": 1,
     "lar": 6,
     "beleza": 3,
-    "casa_e_decoracao": 39,
+    "casa_e_decoracao": 40,
     "utilidades_praticas": 7
    }
   },
@@ -10512,7 +10519,7 @@
     "eletronicos": 11,
     "lar": 1057,
     "pet": 2,
-    "casa_e_decoracao": 2105,
+    "casa_e_decoracao": 2115,
     "eletronicos_e_gadgets": 1
    },
    "achados": 14
@@ -10525,7 +10532,7 @@
     "eletronicos": 16,
     "automotivo": 32,
     "masculino": 1,
-    "casa_e_decoracao": 560,
+    "casa_e_decoracao": 562,
     "eletronicos_e_gadgets": 2
    },
    "achados": 1
@@ -10544,7 +10551,7 @@
    "votos": {
     "brinquedos": 9,
     "eletronicos": 2,
-    "casa_e_decoracao": 50,
+    "casa_e_decoracao": 52,
     "utilidades_praticas": 1
    }
   },
@@ -10603,7 +10610,7 @@
     "automotivo": 9,
     "beleza": 1,
     "utilidades_praticas": 78,
-    "casa_e_decoracao": 41,
+    "casa_e_decoracao": 87,
     "eletronicos_e_gadgets": 72
    }
   },
@@ -10614,8 +10621,8 @@
     "lar": 102,
     "automotivo": 20,
     "brinquedos": 1,
-    "utilidades_praticas": 95,
-    "casa_e_decoracao": 31,
+    "utilidades_praticas": 134,
+    "casa_e_decoracao": 33,
     "eletronicos_e_gadgets": 1
    }
   },
@@ -10644,7 +10651,7 @@
     "automotivo": 351,
     "brinquedos": 3,
     "lar": 4,
-    "eletronicos_e_gadgets": 343,
+    "eletronicos_e_gadgets": 348,
     "casa_e_decoracao": 10,
     "utilidades_praticas": 77
    }
@@ -10668,7 +10675,7 @@
     "eletronicos": 1035,
     "masculino": 1157,
     "moda": 200,
-    "casa_e_decoracao": 263,
+    "casa_e_decoracao": 264,
     "eletronicos_e_gadgets": 1201,
     "utilidades_praticas": 10
    }
@@ -10707,7 +10714,7 @@
    "votos": {
     "eletronicos": 87,
     "masculino": 17,
-    "eletronicos_e_gadgets": 83
+    "eletronicos_e_gadgets": 84
    }
   },
   "101035": {
@@ -10781,7 +10788,7 @@
     "masculino": 31,
     "lar": 26,
     "automotivo": 4,
-    "eletronicos_e_gadgets": 32,
+    "eletronicos_e_gadgets": 33,
     "casa_e_decoracao": 7,
     "utilidades_praticas": 31
    }
@@ -10864,7 +10871,7 @@
     "eletronicos": 15,
     "brinquedos": 34,
     "lar": 10,
-    "eletronicos_e_gadgets": 33,
+    "eletronicos_e_gadgets": 35,
     "utilidades_praticas": 16
    }
   },
@@ -10876,7 +10883,7 @@
     "automotivo": 8,
     "lar": 65,
     "masculino": 4,
-    "eletronicos_e_gadgets": 18220,
+    "eletronicos_e_gadgets": 18845,
     "utilidades_praticas": 54
    }
   },
@@ -10887,19 +10894,19 @@
     "pet": 191,
     "automotivo": 8,
     "lar": 24,
-    "eletronicos_e_gadgets": 17026,
+    "eletronicos_e_gadgets": 17621,
     "utilidades_praticas": 54
    },
    "usos": 3,
    "ultimo_uso": "2026-10-31",
-   "achados": 2
+   "achados": 3
   },
   "100705": {
    "nivel": 1,
    "votos": {
     "eletronicos": 709,
     "pet": 1,
-    "eletronicos_e_gadgets": 565
+    "eletronicos_e_gadgets": 580
    }
   },
   "101104": {
@@ -10909,7 +10916,7 @@
     "pet": 47,
     "lar": 41,
     "masculino": 4,
-    "eletronicos_e_gadgets": 1167
+    "eletronicos_e_gadgets": 1197
    },
    "achados": 1
   },
@@ -10921,8 +10928,8 @@
     "automotivo": 15,
     "brinquedos": 67,
     "masculino": 1,
-    "eletronicos_e_gadgets": 1700,
-    "utilidades_praticas": 366,
+    "eletronicos_e_gadgets": 1720,
+    "utilidades_praticas": 377,
     "casa_e_decoracao": 3
    }
   },
@@ -10930,7 +10937,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 192,
-    "eletronicos_e_gadgets": 277
+    "eletronicos_e_gadgets": 283
    },
    "usos": 1,
    "ultimo_uso": "2026-10-15"
@@ -10941,7 +10948,7 @@
     "eletronicos": 1182,
     "brinquedos": 44,
     "masculino": 1,
-    "utilidades_praticas": 366,
+    "utilidades_praticas": 377,
     "eletronicos_e_gadgets": 52
    },
    "usos": 1,
@@ -10955,7 +10962,7 @@
     "lar": 13,
     "automotivo": 17,
     "casa_fofa": 2,
-    "eletronicos_e_gadgets": 276,
+    "eletronicos_e_gadgets": 282,
     "utilidades_praticas": 111,
     "casa_e_decoracao": 38
    }
@@ -10965,7 +10972,7 @@
    "votos": {
     "eletronicos": 288,
     "pet": 127,
-    "eletronicos_e_gadgets": 230
+    "eletronicos_e_gadgets": 235
    },
    "achados": 1
   },
@@ -10974,7 +10981,7 @@
    "votos": {
     "eletronicos": 391,
     "automotivo": 4,
-    "eletronicos_e_gadgets": 568
+    "eletronicos_e_gadgets": 585
    },
    "usos": 1,
    "ultimo_uso": "2026-10-30"
@@ -10984,7 +10991,7 @@
    "votos": {
     "eletronicos": 310,
     "pet": 3,
-    "eletronicos_e_gadgets": 517
+    "eletronicos_e_gadgets": 529
    }
   },
   "100073": {
@@ -10992,7 +10999,7 @@
    "votos": {
     "eletronicos": 128,
     "masculino": 6,
-    "eletronicos_e_gadgets": 94
+    "eletronicos_e_gadgets": 97
    }
   },
   "101120": {
@@ -11001,7 +11008,7 @@
     "eletronicos": 170,
     "pet": 7,
     "automotivo": 8,
-    "eletronicos_e_gadgets": 105,
+    "eletronicos_e_gadgets": 106,
     "casa_e_decoracao": 3
    },
    "usos": 1,
@@ -11014,8 +11021,8 @@
     "automotivo": 19,
     "brinquedos": 5,
     "eletronicos": 138,
-    "casa_e_decoracao": 595,
-    "utilidades_praticas": 12342,
+    "casa_e_decoracao": 605,
+    "utilidades_praticas": 12343,
     "eletronicos_e_gadgets": 32
    },
    "achados": 15,
@@ -11055,8 +11062,8 @@
     "brinquedos": 9,
     "automotivo": 1,
     "casa_fofa": 17,
-    "eletronicos_e_gadgets": 63,
-    "casa_e_decoracao": 144
+    "eletronicos_e_gadgets": 66,
+    "casa_e_decoracao": 145
    }
   },
   "100048": {
@@ -11082,7 +11089,7 @@
     "masculino": 4,
     "pet": 3,
     "brinquedos": 1,
-    "eletronicos_e_gadgets": 2654
+    "eletronicos_e_gadgets": 2772
    },
    "achados": 3
   },
@@ -11120,7 +11127,7 @@
     "pet": 10,
     "automotivo": 2,
     "casa_e_decoracao": 9,
-    "utilidades_praticas": 1
+    "utilidades_praticas": 4
    }
   },
   "101099": {
@@ -11129,7 +11136,7 @@
     "pet": 2,
     "eletronicos": 201,
     "automotivo": 14,
-    "eletronicos_e_gadgets": 451
+    "eletronicos_e_gadgets": 452
    }
   },
   "100121": {
@@ -11137,7 +11144,7 @@
    "votos": {
     "pet": 8,
     "eletronicos": 344,
-    "eletronicos_e_gadgets": 493,
+    "eletronicos_e_gadgets": 494,
     "utilidades_praticas": 1
    }
   },
@@ -11172,7 +11179,7 @@
     "eletronicos": 7,
     "casa_e_decoracao": 9562,
     "utilidades_praticas": 132,
-    "eletronicos_e_gadgets": 14
+    "eletronicos_e_gadgets": 15
    },
    "achados": 6
   },
@@ -11191,7 +11198,7 @@
     "lar": 239,
     "automotivo": 12,
     "masculino": 1,
-    "casa_e_decoracao": 16621,
+    "casa_e_decoracao": 16622,
     "eletronicos_e_gadgets": 38
    },
    "achados": 421,
@@ -11204,7 +11211,7 @@
     "eletronicos": 6,
     "pet": 53,
     "lar": 17,
-    "utilidades_praticas": 1051,
+    "utilidades_praticas": 1052,
     "eletronicos_e_gadgets": 6
    }
   },
@@ -11231,7 +11238,7 @@
     "masculino": 2,
     "casa_fofa": 4,
     "casa_e_decoracao": 30,
-    "utilidades_praticas": 2,
+    "utilidades_praticas": 3,
     "eletronicos_e_gadgets": 6
    }
   },
@@ -11263,7 +11270,7 @@
     "pet": 2,
     "lar": 2,
     "casa_fofa": 2,
-    "eletronicos_e_gadgets": 45,
+    "eletronicos_e_gadgets": 46,
     "utilidades_praticas": 5,
     "casa_e_decoracao": 17
    },
@@ -11281,7 +11288,7 @@
     "masculino": 11,
     "moda": 19,
     "eletronicos_e_gadgets": 24,
-    "utilidades_praticas": 86
+    "utilidades_praticas": 97
    }
   },
   "101092": {
@@ -11290,7 +11297,7 @@
     "eletronicos": 64,
     "brinquedos": 23,
     "automotivo": 1,
-    "eletronicos_e_gadgets": 374,
+    "eletronicos_e_gadgets": 375,
     "casa_e_decoracao": 3
    }
   },
@@ -11320,7 +11327,8 @@
     "brinquedos": 15,
     "eletronicos": 3,
     "masculino": 1,
-    "utilidades_praticas": 1
+    "utilidades_praticas": 1,
+    "casa_e_decoracao": 1
    },
    "usos": 1,
    "ultimo_uso": "2026-10-15"
@@ -11384,7 +11392,7 @@
     "brinquedos": 19,
     "eletronicos": 327,
     "pet": 13,
-    "casa_e_decoracao": 351,
+    "casa_e_decoracao": 352,
     "eletronicos_e_gadgets": 17,
     "utilidades_praticas": 234
    },
@@ -11414,7 +11422,7 @@
     "masculino": 3,
     "lar": 8,
     "brinquedos": 11,
-    "eletronicos_e_gadgets": 117,
+    "eletronicos_e_gadgets": 123,
     "utilidades_praticas": 5
    },
    "achados": 3,
@@ -11474,7 +11482,7 @@
     "lar": 1,
     "pet": 2,
     "casa_e_decoracao": 14,
-    "utilidades_praticas": 23,
+    "utilidades_praticas": 25,
     "eletronicos_e_gadgets": 3
    }
   },
@@ -11511,7 +11519,7 @@
     "brinquedos": 23,
     "lar": 3,
     "cabelo": 1,
-    "utilidades_praticas": 14,
+    "utilidades_praticas": 15,
     "eletronicos_e_gadgets": 40,
     "casa_e_decoracao": 3
    }
@@ -11540,7 +11548,7 @@
     "masculino": 2,
     "automotivo": 1,
     "autocuidado": 5,
-    "casa_e_decoracao": 58,
+    "casa_e_decoracao": 60,
     "utilidades_praticas": 92,
     "eletronicos_e_gadgets": 12
    }
@@ -11613,7 +11621,7 @@
    "votos": {
     "eletronicos": 67,
     "automotivo": 2,
-    "eletronicos_e_gadgets": 119
+    "eletronicos_e_gadgets": 121
    }
   },
   "100695": {
@@ -11879,7 +11887,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 5764,
-    "utilidades_praticas": 4282,
+    "utilidades_praticas": 4532,
     "eletronicos_e_gadgets": 3
    },
    "usos": 4,
@@ -11895,7 +11903,7 @@
     "masculino": 2,
     "automotivo": 15,
     "casa_fofa": 4,
-    "utilidades_praticas": 4620,
+    "utilidades_praticas": 4892,
     "casa_e_decoracao": 53,
     "eletronicos_e_gadgets": 1203
    }
@@ -11905,10 +11913,10 @@
    "votos": {
     "eletronicos": 7817,
     "masculino": 1,
-    "utilidades_praticas": 4200,
+    "utilidades_praticas": 4449,
     "eletronicos_e_gadgets": 1016
    },
-   "achados": 18
+   "achados": 19
   },
   "101986": {
    "nivel": 2,
@@ -11918,7 +11926,7 @@
     "masculino": 1,
     "brinquedos": 21,
     "automotivo": 13,
-    "utilidades_praticas": 339,
+    "utilidades_praticas": 358,
     "casa_e_decoracao": 4,
     "eletronicos_e_gadgets": 139
    },
@@ -11930,7 +11938,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 2224,
-    "utilidades_praticas": 789,
+    "utilidades_praticas": 844,
     "eletronicos_e_gadgets": 237
    },
    "achados": 8
@@ -11939,7 +11947,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 1140,
-    "utilidades_praticas": 647,
+    "utilidades_praticas": 679,
     "eletronicos_e_gadgets": 9
    },
    "usos": 6,
@@ -11950,7 +11958,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 207,
-    "utilidades_praticas": 108,
+    "utilidades_praticas": 117,
     "casa_e_decoracao": 5,
     "eletronicos_e_gadgets": 230
    }
@@ -11961,7 +11969,7 @@
     "eletronicos": 511,
     "automotivo": 1,
     "lar": 3,
-    "utilidades_praticas": 51,
+    "utilidades_praticas": 54,
     "eletronicos_e_gadgets": 40
    }
   },
@@ -11970,7 +11978,7 @@
    "votos": {
     "eletronicos": 63,
     "automotivo": 1,
-    "utilidades_praticas": 28,
+    "utilidades_praticas": 29,
     "eletronicos_e_gadgets": 1
    }
   },
@@ -11980,7 +11988,7 @@
     "eletronicos": 47,
     "lar": 1,
     "casa_e_decoracao": 82,
-    "utilidades_praticas": 61
+    "utilidades_praticas": 65
    }
   },
   "101173": {
@@ -11990,8 +11998,8 @@
     "brinquedos": 3,
     "automotivo": 3,
     "casa_fofa": 4,
-    "utilidades_praticas": 352,
-    "casa_e_decoracao": 2106
+    "utilidades_praticas": 353,
+    "casa_e_decoracao": 2133
    },
    "achados": 15
   },
@@ -12004,8 +12012,8 @@
     "eletronicos": 55,
     "brinquedos": 15,
     "masculino": 17,
-    "casa_e_decoracao": 571,
-    "utilidades_praticas": 265,
+    "casa_e_decoracao": 588,
+    "utilidades_praticas": 269,
     "eletronicos_e_gadgets": 2
    },
    "achados": 8
@@ -12039,7 +12047,7 @@
     "pet": 13,
     "masculino": 2,
     "casa_e_decoracao": 46,
-    "utilidades_praticas": 73,
+    "utilidades_praticas": 74,
     "eletronicos_e_gadgets": 4
    }
   },
@@ -12050,7 +12058,7 @@
     "eletronicos": 72,
     "masculino": 30,
     "brinquedos": 51,
-    "eletronicos_e_gadgets": 26
+    "eletronicos_e_gadgets": 27
    }
   },
   "102250": {
@@ -12077,7 +12085,7 @@
    "votos": {
     "automotivo": 5,
     "eletronicos": 100,
-    "eletronicos_e_gadgets": 261,
+    "eletronicos_e_gadgets": 266,
     "utilidades_praticas": 6
    }
   },
@@ -12118,7 +12126,7 @@
     "masculino": 10,
     "beleza": 4,
     "autocuidado": 1,
-    "utilidades_praticas": 14,
+    "utilidades_praticas": 17,
     "eletronicos_e_gadgets": 4
    }
   },
@@ -12131,7 +12139,7 @@
     "masculino": 1,
     "eletronicos": 4,
     "beleza": 3,
-    "casa_e_decoracao": 28,
+    "casa_e_decoracao": 29,
     "utilidades_praticas": 83,
     "eletronicos_e_gadgets": 12
    }
@@ -12180,9 +12188,9 @@
     "pet": 6,
     "masculino": 2,
     "automotivo": 1,
-    "casa_e_decoracao": 299,
+    "casa_e_decoracao": 304,
     "eletronicos_e_gadgets": 5,
-    "utilidades_praticas": 152
+    "utilidades_praticas": 154
    }
   },
   "100648": {
@@ -12208,8 +12216,8 @@
     "lar": 250,
     "masculino": 19,
     "automotivo": 81,
-    "eletronicos_e_gadgets": 144,
-    "utilidades_praticas": 25
+    "eletronicos_e_gadgets": 147,
+    "utilidades_praticas": 26
    }
   },
   "101960": {
@@ -12228,7 +12236,7 @@
     "automotivo": 25,
     "lar": 5,
     "brinquedos": 1,
-    "casa_e_decoracao": 223,
+    "casa_e_decoracao": 231,
     "utilidades_praticas": 31
    }
   },
@@ -12254,7 +12262,7 @@
     "brinquedos": 12,
     "lar": 1,
     "casa_fofa": 33,
-    "casa_e_decoracao": 13108,
+    "casa_e_decoracao": 13393,
     "utilidades_praticas": 389,
     "eletronicos_e_gadgets": 81
    },
@@ -12285,7 +12293,7 @@
     "automotivo": 6,
     "lar": 4,
     "brinquedos": 7,
-    "casa_e_decoracao": 42,
+    "casa_e_decoracao": 43,
     "utilidades_praticas": 2
    }
   },
@@ -12408,7 +12416,7 @@
    "votos": {
     "automotivo": 109,
     "eletronicos": 155,
-    "eletronicos_e_gadgets": 170
+    "eletronicos_e_gadgets": 173
    }
   },
   "101429": {
@@ -12437,7 +12445,7 @@
     "lar": 619,
     "eletronicos": 27,
     "casa_e_decoracao": 4,
-    "utilidades_praticas": 1382
+    "utilidades_praticas": 1472
    },
    "achados": 1
   },
@@ -12446,7 +12454,7 @@
    "votos": {
     "lar": 7,
     "brinquedos": 3,
-    "utilidades_praticas": 10
+    "utilidades_praticas": 11
    }
   },
   "100029": {
@@ -12458,14 +12466,14 @@
     "pet": 2,
     "moda": 9,
     "casa_e_decoracao": 48,
-    "utilidades_praticas": 124
+    "utilidades_praticas": 125
    }
   },
   "100186": {
    "nivel": 2,
    "votos": {
     "lar": 19,
-    "utilidades_praticas": 24
+    "utilidades_praticas": 25
    }
   },
   "101159": {
@@ -12519,7 +12527,7 @@
     "masculino": 4,
     "automotivo": 11,
     "eletronicos_e_gadgets": 22,
-    "casa_e_decoracao": 393,
+    "casa_e_decoracao": 396,
     "utilidades_praticas": 310
    },
    "achados": 7
@@ -12575,8 +12583,8 @@
     "eletronicos": 57,
     "automotivo": 5,
     "masculino": 2,
-    "eletronicos_e_gadgets": 50,
-    "utilidades_praticas": 20
+    "eletronicos_e_gadgets": 53,
+    "utilidades_praticas": 21
    },
    "usos": 1,
    "ultimo_uso": "2026-10-13"
@@ -12624,7 +12632,7 @@
    "votos": {
     "eletronicos": 4,
     "lar": 24,
-    "utilidades_praticas": 229,
+    "utilidades_praticas": 232,
     "casa_e_decoracao": 6
    }
   },
@@ -12632,7 +12640,7 @@
    "nivel": 1,
    "votos": {
     "eletronicos": 55,
-    "eletronicos_e_gadgets": 105
+    "eletronicos_e_gadgets": 108
    }
   },
   "100219": {
@@ -12651,7 +12659,7 @@
     "lar": 13,
     "automotivo": 4,
     "masculino": 13,
-    "eletronicos_e_gadgets": 31,
+    "eletronicos_e_gadgets": 32,
     "casa_e_decoracao": 4,
     "utilidades_praticas": 31
    }
@@ -12686,8 +12694,8 @@
     "masculino": 7,
     "automotivo": 19,
     "casa_fofa": 614,
-    "casa_e_decoracao": 2935,
-    "utilidades_praticas": 1783
+    "casa_e_decoracao": 3015,
+    "utilidades_praticas": 1784
    },
    "usos": 1,
    "ultimo_uso": "2026-10-19",
@@ -12700,17 +12708,17 @@
     "automotivo": 7,
     "casa_fofa": 30,
     "utilidades_praticas": 259,
-    "casa_e_decoracao": 1521
+    "casa_e_decoracao": 1567
    },
-   "achados": 3
+   "achados": 4
   },
   "101255": {
    "nivel": 2,
    "votos": {
     "lar": 357,
     "automotivo": 21,
-    "casa_e_decoracao": 1131,
-    "utilidades_praticas": 1411
+    "casa_e_decoracao": 1149,
+    "utilidades_praticas": 1412
    },
    "achados": 9,
    "usos": 1,
@@ -12722,8 +12730,8 @@
     "lar": 39,
     "brinquedos": 5,
     "masculino": 127,
-    "utilidades_praticas": 179,
-    "casa_e_decoracao": 16,
+    "utilidades_praticas": 182,
+    "casa_e_decoracao": 17,
     "eletronicos_e_gadgets": 2
    }
   },
@@ -12886,7 +12894,8 @@
    "votos": {
     "pet": 13,
     "brinquedos": 98,
-    "eletronicos": 7
+    "eletronicos": 7,
+    "utilidades_praticas": 2
    }
   },
   "101362": {
@@ -12917,7 +12926,7 @@
     "automotivo": 14,
     "eletronicos_e_gadgets": 4331,
     "utilidades_praticas": 602,
-    "casa_e_decoracao": 65
+    "casa_e_decoracao": 66
    },
    "achados": 11
   },
@@ -12962,7 +12971,7 @@
     "masculino": 24,
     "eletronicos": 2,
     "lar": 2,
-    "casa_e_decoracao": 17,
+    "casa_e_decoracao": 18,
     "eletronicos_e_gadgets": 1
    }
   },
@@ -13020,7 +13029,7 @@
    "votos": {
     "brinquedos": 17,
     "masculino": 3,
-    "casa_e_decoracao": 15
+    "casa_e_decoracao": 16
    }
   },
   "100953": {
@@ -13143,8 +13152,8 @@
     "lar": 22,
     "eletronicos": 1,
     "masculino": 3,
-    "utilidades_praticas": 13,
-    "casa_e_decoracao": 188
+    "utilidades_praticas": 14,
+    "casa_e_decoracao": 189
    },
    "achados": 1
   },
@@ -13309,7 +13318,7 @@
     "masculino": 18,
     "lar": 9,
     "autocuidado": 5,
-    "utilidades_praticas": 13,
+    "utilidades_praticas": 14,
     "casa_e_decoracao": 5
    }
   },
@@ -13590,7 +13599,7 @@
    "votos": {
     "brinquedos": 25,
     "eletronicos": 4,
-    "casa_e_decoracao": 186,
+    "casa_e_decoracao": 189,
     "utilidades_praticas": 3
    },
    "usos": 1,
@@ -13642,7 +13651,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 26,
-    "eletronicos_e_gadgets": 23
+    "eletronicos_e_gadgets": 24
    }
   },
   "102262": {
@@ -13691,7 +13700,7 @@
    "nivel": 2,
    "votos": {
     "brinquedos": 1,
-    "casa_e_decoracao": 270,
+    "casa_e_decoracao": 282,
     "utilidades_praticas": 31
    }
   },
@@ -13761,7 +13770,7 @@
     "eletronicos": 7,
     "pet": 4,
     "lar": 6,
-    "utilidades_praticas": 2
+    "utilidades_praticas": 3
    }
   },
   "100330": {
@@ -13770,7 +13779,7 @@
     "automotivo": 44,
     "masculino": 19,
     "lar": 5,
-    "utilidades_praticas": 4,
+    "utilidades_praticas": 6,
     "eletronicos_e_gadgets": 3
    }
   },
@@ -13780,8 +13789,8 @@
     "lar": 231,
     "pet": 1,
     "brinquedos": 4,
-    "casa_e_decoracao": 592,
-    "utilidades_praticas": 4,
+    "casa_e_decoracao": 595,
+    "utilidades_praticas": 6,
     "eletronicos_e_gadgets": 1
    }
   },
@@ -13989,7 +13998,7 @@
    "nivel": 2,
    "votos": {
     "brinquedos": 21,
-    "casa_e_decoracao": 32,
+    "casa_e_decoracao": 34,
     "eletronicos_e_gadgets": 2
    }
   },
@@ -14089,7 +14098,7 @@
     "masculino": 1,
     "lar": 27,
     "casa_e_decoracao": 1,
-    "utilidades_praticas": 13
+    "utilidades_praticas": 14
    }
   },
   "101320": {
@@ -14140,7 +14149,7 @@
     "lar": 215,
     "automotivo": 3,
     "casa_e_decoracao": 1,
-    "utilidades_praticas": 6
+    "utilidades_praticas": 13
    }
   },
   "100123": {
@@ -14217,7 +14226,7 @@
     "brinquedos": 6,
     "eletronicos": 4,
     "casa_e_decoracao": 10,
-    "utilidades_praticas": 32,
+    "utilidades_praticas": 34,
     "eletronicos_e_gadgets": 14
    }
   },
@@ -14227,7 +14236,7 @@
     "masculino": 1,
     "lar": 2,
     "automotivo": 1,
-    "utilidades_praticas": 9
+    "utilidades_praticas": 11
    }
   },
   "100098": {
@@ -14524,7 +14533,7 @@
    "votos": {
     "lar": 3,
     "masculino": 2,
-    "utilidades_praticas": 14,
+    "utilidades_praticas": 18,
     "eletronicos_e_gadgets": 1
    }
   },
@@ -14647,7 +14656,7 @@
     "automotivo": 3,
     "casa_e_decoracao": 36,
     "eletronicos_e_gadgets": 3,
-    "utilidades_praticas": 1
+    "utilidades_praticas": 2
    }
   },
   "101319": {
@@ -14655,7 +14664,7 @@
    "votos": {
     "automotivo": 27,
     "masculino": 2,
-    "utilidades_praticas": 8,
+    "utilidades_praticas": 9,
     "casa_e_decoracao": 4
    }
   },
@@ -14740,7 +14749,7 @@
    "nivel": 2,
    "votos": {
     "masculino": 5,
-    "casa_e_decoracao": 245
+    "casa_e_decoracao": 246
    }
   },
   "101001": {
@@ -14759,7 +14768,7 @@
     "automotivo": 2,
     "masculino": 13,
     "autocuidado": 2,
-    "utilidades_praticas": 161
+    "utilidades_praticas": 162
    }
   },
   "101994": {
@@ -15039,7 +15048,7 @@
     "eletronicos": 4,
     "utilidades_praticas": 41,
     "casa_e_decoracao": 94,
-    "eletronicos_e_gadgets": 69
+    "eletronicos_e_gadgets": 70
    }
   },
   "100751": {
@@ -15248,7 +15257,7 @@
    "nivel": 2,
    "votos": {
     "brinquedos": 6,
-    "casa_e_decoracao": 28
+    "casa_e_decoracao": 29
    }
   },
   "101024": {
@@ -15534,7 +15543,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 10,
-    "utilidades_praticas": 22,
+    "utilidades_praticas": 24,
     "eletronicos_e_gadgets": 3
    }
   },
@@ -15636,7 +15645,7 @@
    "nivel": 2,
    "votos": {
     "lar": 9,
-    "utilidades_praticas": 16
+    "utilidades_praticas": 18
    }
   },
   "100022": {
@@ -15942,7 +15951,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 9,
-    "casa_e_decoracao": 1728,
+    "casa_e_decoracao": 1731,
     "eletronicos_e_gadgets": 6,
     "utilidades_praticas": 2
    },
@@ -15970,7 +15979,7 @@
    "nivel": 2,
    "votos": {
     "masculino": 2,
-    "utilidades_praticas": 2
+    "utilidades_praticas": 3
    }
   },
   "100567": {
@@ -16075,7 +16084,7 @@
    "nivel": 2,
    "votos": {
     "casa_e_decoracao": 38,
-    "utilidades_praticas": 18
+    "utilidades_praticas": 19
    }
   },
   "101069": {
@@ -16436,18 +16445,18 @@
    "usos": 0,
    "desde": "2026-11-08"
   },
+  "1643586969": {
+   "nome": "Viva Lux",
+   "achados": 13,
+   "usos": 0,
+   "desde": "2026-11-22"
+  },
   "1661007426": {
    "nome": "Invention Hunters",
    "achados": 12,
    "usos": 10,
    "desde": "2026-10-10",
    "ultimo_uso": "2026-10-31"
-  },
-  "1643586969": {
-   "nome": "Viva Lux",
-   "achados": 12,
-   "usos": 0,
-   "desde": "2026-11-22"
   },
   "442668510": {
    "nome": "Niimbot Official Store",
@@ -16475,19 +16484,19 @@
    "usos": 0,
    "desde": "2026-10-30"
   },
+  "1634348313": {
+   "nome": "Brilora",
+   "achados": 10,
+   "usos": 1,
+   "desde": "2026-10-12",
+   "ultimo_uso": "2026-10-13"
+  },
   "1628808691": {
    "nome": "FlorenceStore",
    "achados": 9,
    "usos": 2,
    "desde": "2026-10-29",
    "ultimo_uso": "2026-10-31"
-  },
-  "1634348313": {
-   "nome": "Brilora",
-   "achados": 9,
-   "usos": 1,
-   "desde": "2026-10-12",
-   "ultimo_uso": "2026-10-13"
   },
   "1333507062": {
    "nome": "Oi Vida Oficial",
@@ -16572,6 +16581,12 @@
    "usos": 0,
    "desde": "2026-11-23"
   },
+  "1142946053": {
+   "nome": "Clariê",
+   "achados": 8,
+   "usos": 0,
+   "desde": "2026-11-23"
+  },
   "406894684": {
    "nome": "Monkey toys",
    "achados": 7,
@@ -16618,12 +16633,6 @@
    "usos": 0,
    "desde": "2026-10-31"
   },
-  "1142946053": {
-   "nome": "Clariê",
-   "achados": 7,
-   "usos": 0,
-   "desde": "2026-11-23"
-  },
   "303439692": {
    "nome": "Inove Papéis de Parede",
    "achados": 7,
@@ -16635,6 +16644,12 @@
    "achados": 7,
    "usos": 0,
    "desde": "2026-10-20"
+  },
+  "1541994310": {
+   "nome": "Nova Link",
+   "achados": 7,
+   "usos": 0,
+   "desde": "2026-11-25"
   },
   "1500993562": {
    "nome": "Swan111.br",
@@ -16657,18 +16672,18 @@
    "desde": "2026-10-23",
    "ultimo_uso": "2026-10-27"
   },
-  "1541994310": {
-   "nome": "Nova Link",
-   "achados": 6,
-   "usos": 0,
-   "desde": "2026-11-25"
-  },
   "998773037": {
    "nome": "@LVSHOP",
    "achados": 6,
    "usos": 1,
    "desde": "2026-10-09",
    "ultimo_uso": "2026-10-10"
+  },
+  "1129899846": {
+   "nome": "VL_Store",
+   "achados": 6,
+   "usos": 0,
+   "desde": "2026-12-03"
   },
   "1452502430": {
    "nome": "Abajurê",
@@ -16707,12 +16722,6 @@
    "achados": 5,
    "usos": 0,
    "desde": "2026-11-03"
-  },
-  "1129899846": {
-   "nome": "VL_Store",
-   "achados": 5,
-   "usos": 0,
-   "desde": "2026-12-03"
   },
   "316371383": {
    "nome": "MultiShop WebStore",
